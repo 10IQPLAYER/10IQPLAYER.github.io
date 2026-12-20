@@ -129,9 +129,12 @@ form.stack input,form.stack textarea{font:16px Chivo;padding:8px 10px;border:1px
 .adp .half{position:relative;flex:1;overflow:hidden;min-height:0}
 .adno{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px;gap:4px;color:#ccc;font:14px/1.4 Arial}.adno p{margin:0}.adno b{color:#fff}.adno a{margin-top:10px;color:#000;background:#fff;padding:9px 14px;border-radius:4px;font-weight:700;text-decoration:none}
 .adp .live .adno{display:none}
-.advol{display:flex;align-items:center;gap:10px;padding:6px 12px;background:#111;flex:none}
-.advol button{width:40px;height:36px;border:0;border-radius:4px;background:#222;color:#fff;font-size:18px;cursor:pointer}.advol button:hover{background:#333}
-.advol input{flex:1;accent-color:#ff3d6e;height:36px}
+.advol{position:absolute;left:10px;bottom:10px;z-index:3;display:flex;align-items:center;gap:4px;padding:3px 6px 3px 3px;border-radius:22px;background:#000b;opacity:0;transition:opacity .2s}
+.adp:hover .advol,.advol:focus-within{opacity:1}
+.advol button{width:38px;height:38px;border:0;border-radius:50%;background:none;color:#fff;font-size:19px;cursor:pointer}.advol button:hover{background:#fff2}
+.advol input{width:0;opacity:0;margin:0;accent-color:#ff3d6e;height:30px;transition:width .2s,opacity .2s}
+.advol:hover input,.advol:focus-within input{width:110px;opacity:1}
+@media(hover:none){.advol{opacity:1}.advol input{width:100px;opacity:1}}
 .adsnd{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);z-index:3;border:0;border-radius:20px;background:#fff;color:#000;font:700 14px Arial;padding:10px 16px;cursor:pointer}
 .adp video.real,.adp iframe.real{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
 @media(max-width:700px){
@@ -347,9 +350,9 @@ let bootFast=false;
 function typeOut(text,el,done){let i=0;const go=()=>{if(i<text.length){const c=text[i++];el.textContent+=c;vkey(c===' '?'space':'k');setTimeout(go,bootFast?28:c===' '?150+Math.random()*90:65+Math.random()*115)}else{vkey('ret',1.2);setTimeout(done,bootFast?60:380)}};setTimeout(go,bootFast?20:250)}
 function key(){if(!muted)vkey('k',.7)}
 function tick(){if(!live())return;const t=AC.currentTime,o=AC.createOscillator(),g=gn(0);o.frequency.value=1400;env(g,t,.03,.001,.04);chain(o,g,master);o.start(t);o.stop(t+.06)}
-function setMute(m){muted=m;try{localStorage.setItem('mc-mute',m?'1':'')}catch(e){}if(master)master.gain.setTargetAtTime(m?0:.9,AC.currentTime,.05);const blocked=!live();$('#snd').textContent=blocked?'Turn sound on':m?'Sound: off':'Sound: on';$('#snd').classList.toggle('need',blocked&&!m);$('#osnd').textContent=blocked||m?'♪ off':'♪ on'}
+function setMute(m){muted=m;try{localStorage.setItem('mc-mute',m?'1':'')}catch(e){}if(master)master.gain.setTargetAtTime(m?0:.9,AC.currentTime,.05);$('#snd').textContent=m?'Sound: off':'Sound: on';$('#osnd').textContent=m?'♪ off':'♪ on'}
 try{muted=!!localStorage.getItem('mc-mute')}catch(e){}
-const sndBtn=()=>{if(!live()){wake();setMute(false);return}setMute(!muted)};$('#snd').onclick=sndBtn;$('#osnd').onclick=sndBtn;setMute(muted);
+const sndBtn=()=>{wake();setMute(!muted)};$('#snd').onclick=sndBtn;$('#osnd').onclick=sndBtn;setMute(muted);
 
 /* ===================== FILM GRAIN ===================== */
 const gc=$('#grain').getContext('2d'),gimg=gc.createImageData(256,144);let grainOn=true;
@@ -563,6 +566,9 @@ function buildRoom(){
  pinBP(blueprint(4,'ENCLOSURE  v2'),.7,.49,-1.05,1.0,-1.985,0,-.05);
  pinBP(blueprint(7,'SIGNAL BOARD'),.8,.56,-2.185,1.45,.64,Math.PI/2,.03);
  pinBP(blueprint(2,'COOLING LOOP'),.6,.42,1.75,1.5,-1.985,0,-.04);
+ // the one right behind the monitor
+ {const t=blueprint(5,'SAHUR  REV ?'),g=t.image.getContext('2d');g.fillStyle='#1d4f8a';g.fillRect(14,14,484,40);g.fillStyle='#e8f1ff';g.font='bold 24px monospace';g.textAlign='center';g.fillText('LARP LARP LARP SAHUR',256,44);g.textAlign='left';g.font='11px monospace';g.fillText('Vlarp = 3.3V ± vibes',300,112);g.fillText('R_sahur 4k7 (approx)',300,124);t.needsUpdate=true;
+  pinBP(t,.71,.5,.42,1.31,-1.985,0,.025)}
  const roll=M({color:0x3a6aa8,roughness:.9});for(const[z,r]of[[.75,.25],[.82,-.1]]){const c=new THREE.Mesh(new THREE.CylinderGeometry(.025,.025,.6,12),roll);c.rotation.set(Math.PI/2,0,0);c.rotation.z=r;c.position.set(2.0,.935,z);S.add(c)}
  // a mug of old coffee on the bench
  const mug2=new THREE.Mesh(new THREE.CylinderGeometry(.035,.032,.09,16),M({color:0xd8d4c8,roughness:.4}));mug2.position.set(1.9,.95,.62);S.add(mug2);
@@ -714,7 +720,7 @@ function enterOS(fast,fromWalk){
 }
 function bootSeq(fromWalk){
  osState='boot';bootFast=false;$('#bhint').hidden=false;const b=$('#boot');b.style.display='block';$('#desk').style.display='none';$('#bar').style.display='none';
- const more=['','> start desktop','','Loading desktop  ','  projects.db ......... OK','  lab_reports ......... OK','  about_me.txt ........ OK','  resume.doc .......... OK','  contact_form ........ OK','  adhd_mode ........... OK','','<b>Welcome back.</b>'];
+ const more=['','> start desktop','','Loading desktop  ','  projects.db ......... OK','  lab_reports ......... OK','  about_me.txt ........ OK','  resume.doc .......... OK','  contact_form ........ OK','  adhd ................ OK','','<b>Welcome back.</b>'];
  const lines=BOOT.concat(more);let i=fromWalk?BOOT.length:0;
  b.innerHTML=lines.slice(0,i).map(l=>esc(l)).join('\n');
  const next=()=>{if(osState!=='boot')return;if(i<lines.length){const l=lines[i++];
@@ -750,7 +756,7 @@ const APPS={
  resume:{t:'resume.doc',i:'doc',w:680,h:560},
  contact:{t:'Contact form',i:'mail',w:480,h:620},
  readme:{t:'READ ME FIRST',i:'note',w:380,h:440,col:2},
- adhd:{t:'ADHD mode',i:'phone',w:330,h:640,col:2}
+ adhd:{t:'ADHD',i:'phone',w:330,h:640,col:2}
 };
 // desktop icons: column 1, then the ones marked col:2 in a second column
 $('#icons').innerHTML=Object.entries(APPS).map(([k,a])=>`<button class="ico" data-app="${k}" style="grid-column:${a.col||1}">${IC[a.i]}<span>${esc(a.t)}</span></button>`).join('')+`<button class="ico" data-act="walk" style="grid-column:2">${IC.walk}<span>Walk in again</span></button>`;
@@ -829,7 +835,7 @@ Full resume: open resume.doc on the desktop.</div>`,
 <h2>Technical skills</h2>${RESUME.skills.map(([k,v])=>`<p><b>${esc(k)}:</b> ${esc(v)}</p>`).join('')}</div>`,
  contact:()=>`<form class="stack" id="mailf"><label>To<input value="${esc(ME.name)}" readonly></label><label for="mn">Your name</label><input id="mn" name="name" required autocomplete="name"><label for="me">Your email, so I can reply</label><input id="me" name="email" type="email" required autocomplete="email"><label for="ms">Subject</label><input id="ms" name="subject" value="Hello from your website"><label for="mm">Message</label><textarea id="mm" name="message" rows="6" required></textarea><div><button class="chip" id="msend" style="background:var(--bar);color:#fff">Send</button></div><p class="note" id="mnote" hidden></p></form>`,
  term:()=>`<div class="term" id="term"><div class="o" id="tout">${esc(ME.name.toLowerCase())}-pc terminal. Type <b>help</b> to see what you can do.\n</div><form id="tform"><span>&gt;</span><input id="tin" aria-label="Command" autocomplete="off" spellcheck="false"></form></div>`,
- adhd:()=>`<div class="adp"><div class="half" id="adBot"><div class="adno"><p><b>The video can't play here.</b></p><p>This preview blocks videos from other sites. It plays on the live site.</p>${adUrl?`<a href="${esc(adUrl)}" target="_blank" rel="noopener">Watch it on TikTok</a>`:''}</div></div>${ADHD.file?`<div class="advol"><button id="admute" aria-label="Mute">&#128266;</button><input id="advol" type="range" min="0" max="100" value="${adVol}" aria-label="Volume"></div>`:''}</div>`,
+ adhd:()=>`<div class="adp"><div class="half" id="adBot"><div class="adno"><p><b>The video can't play here.</b></p><p>This preview blocks videos from other sites. It plays on the live site.</p>${adUrl?`<a href="${esc(adUrl)}" target="_blank" rel="noopener">Watch it on TikTok</a>`:''}</div>${ADHD.file?`<div class="advol"><button id="admute" aria-label="Mute">&#128266;</button><input id="advol" type="range" min="0" max="100" value="${adVol}" aria-label="Volume"></div>`:''}</div></div>`,
  readme:()=>`<div class="paper" style="background:#f6ecb4;border-color:#d8c46a">This is my computer. Everything I've built is in here.
 
  · My Projects: open any file
@@ -837,7 +843,7 @@ Full resume: open resume.doc on the desktop.</div>`,
  · resume.doc: my experience
  · Lab Reports: write-ups from my EE labs
  · Contact form: send me a message or inquiry
- · ADHD mode: gameplay on the side while you read
+ · ADHD: gameplay on the side while you read
 
 Your sound is in the corner, bottom right.
 
@@ -972,7 +978,8 @@ const wake=()=>{if(!AC){initAudio();ambience()}if(AC&&AC.state!=='running')AC.re
 // the visitor's own key press (or tap) wakes the computer
 function pressKey(e){if(!running||woke||e.target.closest&&e.target.closest('#snd'))return;if(ev.askkey||((performance.now()-t0)/1000*PACE)>WAIT-1.2){woke=true;wake();vkey(e.key==='Enter'?'ret':e.key===' '?'space':'k',1.1);$('#hint').style.opacity=0}}
 addEventListener('keydown',pressKey);addEventListener('pointerdown',pressKey);
-addEventListener('pointerdown',wake);addEventListener('keydown',wake);
+// browsers only allow sound after the first click, tap or key, so sound starts on whichever comes first
+['pointerdown','keydown','touchstart','click'].forEach(t=>addEventListener(t,wake,{passive:true}));
 function ready(){
  wake();
  if(window.NO3D||!window.THREE){enterOS(true);return}
