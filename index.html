@@ -767,7 +767,7 @@ function openWin(id,title,icon,html,w,h,at){
  if(WIN[id]){WIN[id].el.querySelectorAll('video').forEach(v=>v.pause());WIN[id].el.querySelector('.wb').innerHTML=html;WIN[id].el.classList.remove('min');focusWin(id);return WIN[id].el}
  const el=document.createElement('section');el.className='win';el.dataset.id=id;el.setAttribute('role','dialog');el.setAttribute('aria-label',title);
  el.innerHTML=`<header class="tb"><span class="ti">${IC[icon]}${esc(title)}</span><button class="mn" aria-label="Minimise">–</button><button class="cl" aria-label="Close">×</button></header><div class="wb">${html}</div>`;
- const D=$('#desk'),dw=D.clientWidth,dh=D.clientHeight;w=Math.min(w,dw-20);h=Math.min(h,dh-20);
+ const D=$('#desk'),dw=D.clientWidth,dh=D.clientHeight,k=Math.max(1,Math.min(dw/1200,dh/720,1.8));w=Math.min(w*k,dw-20);h=Math.min(h*k,dh-20);
  el.style.width=w+'px';el.style.height=h+'px';
  el.style.left=Math.max(8,Math.min(dw-w-8,110+cascade*34+(dw-w-110)*.25))+'px';el.style.top=Math.max(8,Math.min(dh-h-8,20+cascade*30))+'px';cascade=(cascade+1)%6;
  if(at==='right'){el.style.left=Math.max(8,dw-w-24)+'px';el.style.top='24px'}
@@ -984,7 +984,16 @@ function ready(){
  wake();
  if(window.NO3D||!window.THREE){enterOS(true);return}
  try{buildRoom();setupPath();drawScreen(0)}catch(err){window.NO3D=1;enterOS(true);return}
- startWalk();
+ // browsers hold sound until the first click or key: if it's already allowed, walk straight in, otherwise wait at the door for one
+ setTimeout(()=>live()?startWalk():atDoor(),200);
+}
+function atDoor(){
+ $('#room').style.display='block';$('#grain').style.display=$('#vig').style.display='block';
+ const [p,l,f]=pathAt(0);cam.position.copy(p);cam.lookAt(l);cam.fov=f;cam.updateProjectionMatrix();R.shadowMap.needsUpdate=true;R.render(S,cam);
+ $('#fade').style.transition='opacity 1.4s';$('#fade').style.opacity=0;
+ const h=$('#hint');h.textContent=matchMedia('(pointer:fine)').matches?'Click to enter':'Tap to enter';h.style.fontSize='15px';h.style.opacity=1;
+ const go=e=>{if(e.target.closest&&e.target.closest('#snd'))return;removeEventListener('pointerdown',go);removeEventListener('keydown',go);h.style.fontSize='';wake();startWalk()};
+ addEventListener('pointerdown',go);addEventListener('keydown',go);
 }
 if(document.readyState==='complete')ready();else addEventListener('load',ready);
 }
