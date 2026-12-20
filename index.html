@@ -76,6 +76,7 @@ button{font:inherit;color:inherit}
 .game header{display:flex;align-items:center;gap:10px;margin-bottom:8px}.game h2{margin:0;font-size:17px}
 .gtag{font:700 12px "IBM Plex Mono",monospace;background:var(--gc);color:#111;padding:3px 7px;border-radius:3px}
 .game dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0 0 6px}.game dt{color:var(--mute);font-size:14px}.game dd{margin:0;font-weight:700}
+.gshot{display:block;width:100%;margin-top:10px;padding:0;border:1px solid #0003;border-radius:3px;background:#000;cursor:zoom-in;overflow:hidden}.gshot img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top}.gshot:hover{outline:2px solid var(--gc)}
 .game ul{margin:6px 0 0;padding-left:18px;font-size:14px}.game p{margin:0}
 .files{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
 .file{display:grid;gap:6px;text-align:left;padding:8px;border:1px solid #0000;border-radius:5px;background:none;cursor:pointer;color:var(--ink)}
@@ -221,9 +222,9 @@ const LABS=[];
    and a game with nothing filled in shows "Stats coming soon".
    rank: current rank | peak: best rank ever | main: role / agent / champion | hours: e.g. '1,200+' | notes: list of highlights */
 const GAMES=[
- {name:'League of Legends',short:'LoL',color:'#c8aa6e',rank:'Challenger in 3 roles (top 0.01%)',peak:'#4 on the NA ladder (2020 season)',main:'ADC, mid and jungle',hours:'',notes:['#9 Challenger at 1,214 LP, 172W–114L, in the 2020 season',"Managed CSUN Black to a top-8 national finish in Riot Games' 2025 collegiate tournament",'Shot-caller and coach for the CSUN eSports Club']},
- {name:'Counter-Strike 2',short:'CS2',color:'#de9b35',rank:'27,316 Premier rating (Season 4)',peak:'27,712',main:'',hours:'849',notes:['Top 1% of active Premier players','86 Premier wins this season','13-year Steam account']},
- {name:'Valorant',short:'VAL',color:'#ff4655',rank:'Immortal 2',peak:'#7,600 on the leaderboard (Episode 4, Act I)',main:'',hours:'',notes:['172 competitive wins']},
+ {name:'League of Legends',short:'LoL',color:'#c8aa6e',rank:'Challenger in 3 roles (top 0.01%)',peak:'#4 on the NA ladder (2020 season)',main:'ADC, mid and jungle',hours:'',photo:'img/gaming-league.jpg',notes:['#9 Challenger at 1,214 LP, 172W–114L, in the 2020 season',"Managed CSUN Black to a top-8 national finish in Riot Games' 2025 collegiate tournament",'Shot-caller and coach for the CSUN eSports Club']},
+ {name:'Counter-Strike 2',short:'CS2',color:'#de9b35',rank:'27,316 Premier rating (Season 4)',peak:'27,712',main:'',hours:'849',photo:'img/gaming-cs2.jpg',notes:['Top 1% of active Premier players','86 Premier wins this season','13-year Steam account']},
+ {name:'Valorant',short:'VAL',color:'#ff4655',rank:'Immortal 2',peak:'#7,600 on the leaderboard (Episode 4, Act I)',main:'',hours:'',photo:'img/gaming-valorant.jpg',notes:['172 competitive wins']},
  {name:'Overwatch 2',short:'OW2',color:'#f99e1a',rank:'Master',peak:'',main:'',hours:'',notes:[]}
 ];
 /* RESUME: shown in the resume window. Phone and email are left out on purpose. */
@@ -560,20 +561,20 @@ function buildRoom(){
  box(.45,1.3,.55,M({color:0x1b1d1f,roughness:.5}),-1.95,.65,1.35);
  LAB.rack=panel(.48,1.2,96,240,-1.722,.67,1.35);LAB.rack.m.rotation.y=Math.PI/2;
  // blueprints pinned to the walls and rolled up on the bench
- const blueprint=(seed,title)=>cTex(512,360,(g,w,h)=>{g.fillStyle='#1d4f8a';g.fillRect(0,0,w,h);g.strokeStyle='rgba(220,235,255,.18)';g.lineWidth=1;for(let x=0;x<w;x+=16){g.beginPath();g.moveTo(x,0);g.lineTo(x,h);g.stroke()}for(let y=0;y<h;y+=16){g.beginPath();g.moveTo(0,y);g.lineTo(w,y);g.stroke()}
+ const blueprint=(seed,title,o={})=>cTex(512,360,(g,w,h)=>{g.fillStyle='#1d4f8a';g.fillRect(0,0,w,h);g.strokeStyle='rgba(220,235,255,.18)';g.lineWidth=1;for(let x=0;x<w;x+=16){g.beginPath();g.moveTo(x,0);g.lineTo(x,h);g.stroke()}for(let y=0;y<h;y+=16){g.beginPath();g.moveTo(0,y);g.lineTo(w,y);g.stroke()}
   g.strokeStyle='#e8f1ff';g.fillStyle='#e8f1ff';g.lineWidth=2;g.strokeRect(10,10,w-20,h-20);
   let r=seed;const rnd=()=>(r=(r*9301+49297)%233280)/233280;
   if(seed%2){// circuit schematic
    g.beginPath();g.moveTo(40,70);for(let i=0;i<6;i++){const x=60+i*60;g.lineTo(x,70);g.lineTo(x+8,58);g.lineTo(x+16,82);g.lineTo(x+24,58);g.lineTo(x+32,82);g.lineTo(x+40,70)}g.lineTo(w-40,70);g.lineTo(w-40,250);g.lineTo(40,250);g.closePath();g.stroke();
-   for(let i=0;i<4;i++){const x=90+i*95;g.strokeRect(x,130,50,70);for(let k=0;k<4;k++){g.beginPath();g.moveTo(x-10,140+k*16);g.lineTo(x,140+k*16);g.moveTo(x+50,140+k*16);g.lineTo(x+60,140+k*16);g.stroke()}g.font='12px monospace';g.fillText(['U1','U2','IC3','Q?'][i],x+12,170)}
+   for(let i=0;i<4;i++){const x=90+i*95;g.strokeRect(x,130,50,70);for(let k=0;k<4;k++){g.beginPath();g.moveTo(x-10,140+k*16);g.lineTo(x,140+k*16);g.moveTo(x+50,140+k*16);g.lineTo(x+60,140+k*16);g.stroke()}g.font='12px monospace';g.fillText((o.labels||['U1','U2','IC3','Q?'])[i],x+12,170)}
    g.beginPath();g.moveTo(40,160);g.lineTo(40,250);g.stroke();g.beginPath();g.moveTo(28,160);g.lineTo(52,160);g.moveTo(34,168);g.lineTo(46,168);g.stroke();
   }else{// mechanical drawing
    g.beginPath();g.arc(170,170,90,0,7);g.stroke();g.beginPath();g.arc(170,170,40,0,7);g.stroke();for(let i=0;i<8;i++){const a=i*Math.PI/4;g.beginPath();g.arc(170+Math.cos(a)*65,170+Math.sin(a)*65,8,0,7);g.stroke()}
    g.setLineDash([8,5]);g.beginPath();g.moveTo(60,170);g.lineTo(280,170);g.moveTo(170,60);g.lineTo(170,280);g.stroke();g.setLineDash([]);
    g.strokeRect(310,80,150,180);g.strokeRect(330,110,110,40);g.beginPath();g.moveTo(310,60);g.lineTo(460,60);g.stroke();g.font='12px monospace';g.fillText('Ø180',220,52);g.fillText('150',375,55);
   }
-  for(let i=0;i<5;i++){g.font='11px monospace';g.fillText('NOTE '+(i+1)+': '+['DO NOT POWER BEFORE 3AM','REV C. ASK NO ONE','GROUND TO CHASSIS','SEE PAGE 4 (MISSING)','IT WORKED ONCE'][(i+seed)%5],24,h-96+i*14)}
-  g.strokeRect(w-200,h-80,180,60);g.font='bold 15px monospace';g.fillText(title,w-190,h-56);g.font='11px monospace';g.fillText('DWG '+(1000+seed*37)+'  SHEET '+(seed%3+1)+'/3',w-190,h-36);
+  for(let i=0;i<5;i++){g.font='11px monospace';g.fillText(o.notes?o.notes[i]:'NOTE '+(i+1)+': '+['DO NOT POWER BEFORE 3AM','REV C. ASK NO ONE','GROUND TO CHASSIS','SEE PAGE 4 (MISSING)','IT WORKED ONCE'][(i+seed)%5],24,h-96+i*14)}
+  g.strokeRect(w-200,h-80,180,60);g.font='bold 15px monospace';g.fillText(title,w-190,h-56);g.font='11px monospace';g.fillText(o.dwg||'DWG '+(1000+seed*37)+'  SHEET '+(seed%3+1)+'/3',w-190,h-36);
   noise(g,w,h,22)});
  const pinBP=(tex,w,h,x,y,z,ry,rz)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),M({map:tex,roughness:.95}));m.position.set(x,y,z);m.rotation.set(0,ry,rz||0);m.receiveShadow=true;S.add(m);
   for(const[dx,dy]of[[-1,1],[1,1]]){const pin=new THREE.Mesh(new THREE.SphereGeometry(.008,6,4),new THREE.MeshBasicMaterial({color:0x8a1a14}));pin.position.copy(m.position);pin.translateX(dx*w*.45);pin.translateY(dy*h*.43);pin.translateZ(.01);pin.rotation.copy(m.rotation);S.add(pin)}};
@@ -582,7 +583,7 @@ function buildRoom(){
  pinBP(blueprint(7,'SIGNAL BOARD'),.8,.56,-2.185,1.45,.64,Math.PI/2,.03);
  pinBP(blueprint(2,'COOLING LOOP'),.6,.42,1.75,1.5,-1.985,0,-.04);
  // the one right behind the monitor
- {const t=blueprint(5,'SAHUR  REV ?'),g=t.image.getContext('2d');g.fillStyle='#1d4f8a';g.fillRect(14,14,484,40);g.fillStyle='#e8f1ff';g.font='bold 24px monospace';g.textAlign='center';g.fillText('LARP LARP LARP SAHUR',256,44);g.textAlign='left';g.font='11px monospace';g.fillText('Vlarp = 3.3V ± vibes',300,112);g.fillText('R_sahur 4k7 (approx)',300,124);t.needsUpdate=true;
+ {const t=blueprint(5,'SAHUR  REV 67',{labels:['U67','IC67','6.7k','Q67'],dwg:'DWG 6767  SHEET 6/7',notes:['NOTE 6: DO NOT POWER BEFORE 6:07AM','NOTE 7: 67 OHMS. NOT 68. NEVER 68','NOTE 6.7: GROUND TO CHASSIS 67','NOTE 67: SEE PAGE 67 (MISSING)','NOTE 6-7: IT WORKED 67 TIMES']}),g=t.image.getContext('2d');g.fillStyle='#1d4f8a';g.fillRect(14,14,484,40);g.fillStyle='#e8f1ff';g.font='bold 24px monospace';g.textAlign='center';g.fillText('LARP LARP LARP SAHUR',256,44);g.textAlign='left';g.font='11px monospace';g.fillText('Vlarp = 6.7V ± 0.67',300,112);g.fillText('R_sahur 67Ω (6-7)',300,124);t.needsUpdate=true;
   pinBP(t,.71,.5,.42,1.31,-1.985,0,.025)}
  const roll=M({color:0x3a6aa8,roughness:.9});for(const[z,r]of[[.75,.25],[.82,-.1]]){const c=new THREE.Mesh(new THREE.CylinderGeometry(.025,.025,.6,12),roll);c.rotation.set(Math.PI/2,0,0);c.rotation.z=r;c.position.set(2.0,.935,z);S.add(c)}
  // a mug of old coffee on the bench
@@ -850,7 +851,7 @@ Languages:  ${ME.skills.map(esc).join(', ')}
 Outside the lab: ${ME.outside.map(esc).join(', ')}
 
 Full resume: open resume.doc on the desktop.</div>`,
- games:()=>`<div class="games">${GAMES.map(g=>{const rows=[['Rank',g.rank],['Peak',g.peak],['Main',g.main],['Hours',g.hours]].filter(r=>r[1]);return `<article class="game" style="--gc:${esc(g.color)}"><header><span class="gtag">${esc(g.short)}</span><h2>${esc(g.name)}</h2></header>${rows.length||(g.notes||[]).length?`<dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>${(g.notes||[]).length?`<ul>${g.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:''}`:'<p class="mute">Stats coming soon.</p>'}</article>`}).join('')}</div>`,
+ games:()=>`<div class="games">${GAMES.map(g=>{const rows=[['Rank',g.rank],['Peak',g.peak],['Main',g.main],['Hours',g.hours]].filter(r=>r[1]);return `<article class="game" style="--gc:${esc(g.color)}"><header><span class="gtag">${esc(g.short)}</span><h2>${esc(g.name)}</h2></header>${rows.length||(g.notes||[]).length?`<dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>${(g.notes||[]).length?`<ul>${g.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:''}`:'<p class="mute">Stats coming soon.</p>'}${g.photo?`<button class="gshot" data-gphoto="${GAMES.indexOf(g)}" aria-label="Open ${esc(g.name)} screenshot"><img src="${esc(g.photo)}" alt="${esc(g.name)} rank screenshot"></button>`:''}</article>`}).join('')}</div>`,
  labs:()=>LABS.length?`<div class="files">${LABS.map(l=>`<button class="file" data-lab="${esc(l.id)}">${IC.doc}<b>${esc(l.title)}</b><small>${esc(l.course)} · ${esc(l.date)}</small><small>${esc(l.summary)}</small></button>`).join('')}</div>`:`<div class="empty">${IC.folder}<p><b>No lab reports yet.</b></p><p class="mute">Reports from my EE courses will show up here soon.</p></div>`,
  resume:()=>`<div class="paper cv"><h1>${esc(RESUME.name)}</h1><p class="mute">${esc(RESUME.where)}</p>
 <h2>Education</h2>${RESUME.edu.map(e=>`<div class="row"><b>${esc(e.school)}</b><span>${esc(e.place)}</span></div><div class="row"><i>${esc(e.degree)} · ${esc(e.note)}</i><span>${esc(e.when)}</span></div><p>Coursework: ${esc(e.course)}</p><p>Honors & affiliations: ${esc(e.honors)}</p>`).join('')}
@@ -964,6 +965,7 @@ os.addEventListener('click',e=>{
  else if(d.act==='off'){toggleMenu(false);shutDown()}
  else if(d.open){openProject(d.open)}
  else if(d.lab){const l=LABS.find(x=>x.id===d.lab);if(l)openWin('lab-'+l.id,l.title,'doc',`<div class="paper cv"><h1>${esc(l.title)}</h1><p class="mute">${esc(l.course)} · ${esc(l.date)}</p><p><b>${esc(l.summary)}</b></p>${(l.sections||[]).map(([h,t])=>`<h2>${esc(h)}</h2><p>${esc(t)}</p>`).join('')}</div>`,680,560)}
+ else if(d.gphoto){const g=GAMES[+d.gphoto];if(g&&g.photo)openWin('gp-'+d.gphoto,g.name+' screenshot','doc',`<figure class="big"><img src="${esc(g.photo)}" alt="${esc(g.name)} rank screenshot"><figcaption>${esc(g.name)}: ${esc(g.rank)}</figcaption></figure>`,900,600)}
  else if(d.photo){const [pid,i]=d.photo.split(':'),pr=PROJECTS.find(x=>x.id===pid),ph=pr&&pr.photos[+i];if(ph)openWin('ph-'+d.photo.replace(':','-'),ph[1],'doc',`<figure class="big"><img src="${esc(ph[0])}" alt="${esc(ph[1])}"><figcaption>${esc(ph[1])}</figcaption></figure>`,720,560)}
  else if(d.filter){filt=d.filter;tick();refresh('projects')}
  else if(d.task){const w=WIN[d.task];if(w.el.classList.contains('on')&&!w.el.classList.contains('min'))w.el.classList.add('min');else{w.el.classList.remove('min');focusWin(d.task)}drawTasks()}
