@@ -71,6 +71,12 @@ button{font:inherit;color:inherit}
 .tool input{flex:1 1 160px;font:16px Chivo;padding:8px 10px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink)}
 .chip{min-height:38px;padding:6px 12px;border:1px solid var(--line);border-radius:4px;background:var(--panel2);cursor:pointer;color:var(--ink)}
 .chip.on{background:var(--bar);color:#fff;border-color:var(--bar)}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.game{background:#fbfaf6;border:1px solid #0002;border-top:4px solid var(--gc);border-radius:4px;padding:12px 14px}
+.game header{display:flex;align-items:center;gap:10px;margin-bottom:8px}.game h2{margin:0;font-size:17px}
+.gtag{font:700 12px "IBM Plex Mono",monospace;background:var(--gc);color:#111;padding:3px 7px;border-radius:3px}
+.game dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0 0 6px}.game dt{color:var(--mute);font-size:14px}.game dd{margin:0;font-weight:700}
+.game ul{margin:6px 0 0;padding-left:18px;font-size:14px}.game p{margin:0}
 .files{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
 .file{display:grid;gap:6px;text-align:left;padding:8px;border:1px solid #0000;border-radius:5px;background:none;cursor:pointer;color:var(--ink)}
 .file:hover,.file:focus-visible{background:#ffffff80;border-color:var(--line)}
@@ -211,6 +217,14 @@ const ME={
    Example: {id:'lab7',title:'ADC and LCD',course:'ECE 425',date:'Jun 2026',summary:'One line on what the lab did.',
              sections:[['Objective','...'],['Procedure','...'],['Results','...'],['Conclusion','...']]} */
 const LABS=[];
+/* GAMING: shown in the Gaming window on the desktop. Fill in what you want; empty fields are hidden,
+   and a game with nothing filled in shows "Stats coming soon".
+   rank: current rank | peak: best rank ever | main: role / agent / champion | hours: e.g. '1,200+' | notes: list of highlights */
+const GAMES=[
+ {name:'Overwatch 2',short:'OW2',color:'#f99e1a',rank:'',peak:'',main:'',hours:'',notes:[]},
+ {name:'Valorant',short:'VAL',color:'#ff4655',rank:'',peak:'',main:'',hours:'',notes:[]},
+ {name:'Counter-Strike 2',short:'CS2',color:'#de9b35',rank:'',peak:'',main:'',hours:'',notes:[]}
+];
 /* RESUME: shown in the resume window. Phone and email are left out on purpose. */
 const RESUME={
  name:'Mervyn Harsini',where:'Los Angeles, CA',
@@ -727,7 +741,7 @@ function enterOS(fast,fromWalk){
 }
 function bootSeq(fromWalk){
  osState='boot';bootFast=false;$('#bhint').hidden=false;const b=$('#boot');b.style.display='block';$('#desk').style.display='none';$('#bar').style.display='none';
- const more=['','> start desktop','','Loading desktop  ','  projects.db ......... OK','  lab_reports ......... OK','  about_me.txt ........ OK','  resume.doc .......... OK','  contact_form ........ OK','  adhd ................ OK','','<b>Welcome back.</b>'];
+ const more=['','> start desktop','','Loading desktop  ','  projects.db ......... OK','  lab_reports ......... OK','  about_me.txt ........ OK','  resume.doc .......... OK','  contact_form ........ OK','  gaming .............. OK','  adhd ................ OK','','<b>Welcome back.</b>'];
  const lines=BOOT.concat(more);let i=fromWalk?BOOT.length:0;
  b.innerHTML=lines.slice(0,i).map(l=>esc(l)).join('\n');
  const next=()=>{if(osState!=='boot')return;if(i<lines.length){const l=lines[i++];
@@ -752,6 +766,7 @@ const IC={
  mail:'<svg viewBox="0 0 48 48"><rect x="4" y="10" width="40" height="28" rx="3" fill="#eae6da"/><path d="M5 12l19 15 19-15" fill="none" stroke="#2a3433" stroke-width="3"/><circle cx="38" cy="12" r="6" fill="#e0483a"/></svg>',
  term:'<svg viewBox="0 0 48 48"><rect x="4" y="7" width="40" height="34" rx="3" fill="#1a2120"/><rect x="4" y="7" width="40" height="6" rx="3" fill="#56605d"/><path d="M11 21l7 5-7 5" fill="none" stroke="#9fe3b4" stroke-width="3"/><rect x="21" y="30" width="12" height="3" fill="#9fe3b4"/></svg>',
  note:'<svg viewBox="0 0 48 48"><path d="M8 6h32v28l-8 8H8z" fill="#e8d36a"/><path d="M40 34h-8v8z" fill="#c2ad4a"/><g fill="#6b5f2a"><rect x="13" y="14" width="20" height="2"/><rect x="13" y="20" width="16" height="2"/><rect x="13" y="26" width="18" height="2"/></g></svg>',
+ pad:'<svg viewBox="0 0 48 48"><path d="M12 14h24c5 0 9 4 9 9l1 10c.4 4-3 6-6 4l-6-5H14l-6 5c-3 2-6.4 0-6-4l1-10c0-5 4-9 9-9z" fill="#2b2f36"/><rect x="10" y="21" width="10" height="3" fill="#d8dde4"/><rect x="13.5" y="17.5" width="3" height="10" fill="#d8dde4"/><circle cx="33" cy="20" r="2.4" fill="#ff4655"/><circle cx="38" cy="25" r="2.4" fill="#f99e1a"/><circle cx="28" cy="25" r="2.4" fill="#5fd0ee"/><circle cx="33" cy="30" r="2.4" fill="#9fe3b4"/></svg>',
  walk:'<svg viewBox="0 0 48 48"><rect x="12" y="4" width="24" height="40" rx="2" fill="#3b342c"/><circle cx="31" cy="25" r="2" fill="#c8b37a"/><path d="M12 44h24" stroke="#000" stroke-width="2"/></svg>',
  phone:'<svg viewBox="0 0 48 48"><rect x="13" y="3" width="22" height="42" rx="4" fill="#1b1b1f"/><rect x="15.5" y="8" width="17" height="15" fill="#ff3d6e"/><rect x="15.5" y="24" width="17" height="15" fill="#2fd27a"/><path d="M21 12l6 3.5-6 3.5z" fill="#fff"/><circle cx="24" cy="42" r="1.6" fill="#666"/></svg>',
  power:'<svg viewBox="0 0 48 48"><circle cx="24" cy="26" r="14" fill="none" stroke="#e0483a" stroke-width="4"/><path d="M24 6v18" stroke="#e0483a" stroke-width="4"/></svg>'
@@ -763,6 +778,7 @@ const APPS={
  resume:{t:'resume.doc',i:'doc',w:680,h:560},
  contact:{t:'Contact form',i:'mail',w:480,h:620},
  readme:{t:'READ ME FIRST',i:'note',w:380,h:440,col:2},
+ games:{t:'Gaming',i:'pad',w:640,h:420,col:2},
  adhd:{t:'ADHD',i:'phone',w:330,h:640,col:2}
 };
 // desktop icons: column 1, then the ones marked col:2 in a second column
@@ -833,6 +849,7 @@ Languages:  ${ME.skills.map(esc).join(', ')}
 Outside the lab: ${ME.outside.map(esc).join(', ')}
 
 Full resume: open resume.doc on the desktop.</div>`,
+ games:()=>`<div class="games">${GAMES.map(g=>{const rows=[['Rank',g.rank],['Peak',g.peak],['Main',g.main],['Hours',g.hours]].filter(r=>r[1]);return `<article class="game" style="--gc:${esc(g.color)}"><header><span class="gtag">${esc(g.short)}</span><h2>${esc(g.name)}</h2></header>${rows.length||(g.notes||[]).length?`<dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>${(g.notes||[]).length?`<ul>${g.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:''}`:'<p class="mute">Stats coming soon.</p>'}</article>`}).join('')}</div>`,
  labs:()=>LABS.length?`<div class="files">${LABS.map(l=>`<button class="file" data-lab="${esc(l.id)}">${IC.doc}<b>${esc(l.title)}</b><small>${esc(l.course)} · ${esc(l.date)}</small><small>${esc(l.summary)}</small></button>`).join('')}</div>`:`<div class="empty">${IC.folder}<p><b>No lab reports yet.</b></p><p class="mute">Reports from my EE courses will show up here soon.</p></div>`,
  resume:()=>`<div class="paper cv"><h1>${esc(RESUME.name)}</h1><p class="mute">${esc(RESUME.where)}</p>
 <h2>Education</h2>${RESUME.edu.map(e=>`<div class="row"><b>${esc(e.school)}</b><span>${esc(e.place)}</span></div><div class="row"><i>${esc(e.degree)} · ${esc(e.note)}</i><span>${esc(e.when)}</span></div><p>Coursework: ${esc(e.course)}</p><p>Honors & affiliations: ${esc(e.honors)}</p>`).join('')}
@@ -849,6 +866,7 @@ Full resume: open resume.doc on the desktop.</div>`,
  · resume.doc: my experience
  · Lab Reports: write-ups from my EE labs
  · Contact form: send me a message or inquiry
+ · Gaming: my ranks and achievements
  · ADHD: gameplay on the side while you read
 
 Your sound is in the corner, bottom right.
