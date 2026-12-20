@@ -572,9 +572,15 @@ function buildRoom(){
  const roll=M({color:0x3a6aa8,roughness:.9});for(const[z,r]of[[.75,.25],[.82,-.1]]){const c=new THREE.Mesh(new THREE.CylinderGeometry(.025,.025,.6,12),roll);c.rotation.set(Math.PI/2,0,0);c.rotation.z=r;c.position.set(2.0,.935,z);S.add(c)}
  // a mug of old coffee on the bench
  const mug2=new THREE.Mesh(new THREE.CylinderGeometry(.035,.032,.09,16),M({color:0xd8d4c8,roughness:.4}));mug2.position.set(1.9,.95,.62);S.add(mug2);
- const clk=new THREE.Mesh(new THREE.CircleGeometry(.13,32),M({color:0xd8d3c4}));clk.position.set(-.6,2.0,-1.985);S.add(clk);
- const now=new Date(),hrs=(now.getHours()%12+now.getMinutes()/60),mins=now.getMinutes();
- for(const[a,l,w]of[[hrs/12,.07,.012],[mins/60,.1,.007]]){const hnd=new THREE.Mesh(new THREE.PlaneGeometry(w,l),M({color:0x111111}));hnd.geometry.translate(0,l/2,0);hnd.position.set(-.6,2.0,-1.98);hnd.rotation.z=-a*Math.PI*2;S.add(hnd);clockHand=hnd}
+ // red digital wall clock showing the visitor's real time
+ {const body=new THREE.Mesh(new THREE.BoxGeometry(.36,.14,.05),M({color:0x141414,roughness:.6}));body.position.set(-.6,2.0,-1.96);S.add(body);
+  const c=document.createElement('canvas');c.width=256;c.height=96;const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;
+  const face=new THREE.Mesh(new THREE.PlaneGeometry(.32,.12),new THREE.MeshBasicMaterial({map:t}));face.position.set(-.6,2.0,-1.934);S.add(face);
+  const glow=new THREE.PointLight(0xff2010,.12,1.1,2);glow.position.set(-.6,2.0,-1.85);S.add(glow);
+  clockHand=()=>{const g=c.getContext('2d'),d=new Date(),h=d.getHours()%12||12,m=String(d.getMinutes()).padStart(2,'0'),col=d.getSeconds()%2?' ':':';
+   g.fillStyle='#070202';g.fillRect(0,0,256,96);g.font='bold 74px "Courier New",monospace';g.textAlign='center';g.textBaseline='middle';
+   g.fillStyle='#2a0806';g.fillText('88:88',128,52);g.shadowColor='#ff2a14';g.shadowBlur=14;g.fillStyle='#ff3b22';g.fillText(String(h).padStart(2,' ')+col+m,128,52);g.shadowBlur=0;
+   g.fillStyle=d.getHours()>=12?'#ff3b22':'#2a0806';g.fillRect(232,14,10,10);t.needsUpdate=true};clockHand()}
  // a cable and a bin
  const bin=new THREE.Mesh(new THREE.CylinderGeometry(.13,.11,.3,20,1,true),M({color:0x2a2e2c,side:THREE.DoubleSide}));bin.position.set(-.35,.15,-1.6);bin.castShadow=true;S.add(bin);
  addEventListener('resize',()=>{R.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()});
@@ -691,11 +697,12 @@ function frame(now){
  rainTex.offset.y+=dt*.9;
  if(now-lastScr>70||bootAt>0&&now-lastScr>40){lastScr=now;drawScreen(t)}
  if(now-lastLab>90){lastLab=now;drawLab(t)}
+ if(clockHand&&now-lastClk>500){lastClk=now;clockHand()}
  if(t>.3)once('fadein',0,()=>$('#fade').style.opacity=0);
  avg=avg*.95+dt*.05;if(t>.8&&t<2.4&&avg>.024&&!lowRes){lowRes=1;R.setPixelRatio(.85);R.setSize(innerWidth,innerHeight,false)}
  R.render(S,cam);
 }
-let lastLab=0,spd=0,prev=null,lightning=0,fc=0,lastScr=0,avg=.016,lowRes=0;
+let lastClk=0,lastLab=0,spd=0,prev=null,lightning=0,fc=0,lastScr=0,avg=.016,lowRes=0;
 addEventListener('pointermove',e=>{look.tx=(e.clientX/innerWidth-.5)*2;look.ty=(e.clientY/innerHeight-.5)*2});
 function startWalk(){
  $('#snd').hidden=false;
