@@ -303,8 +303,8 @@ while (1) {
 32: sw   $t2, 2($zero)     # mem[2] = sum`,
   circuits:[
    ['img/cpu/alu-1bit.png','ALU_1bit: the starting point. One bit of the ALU: AInvert and BInvert muxes, an AND gate, an OR gate, a full adder and a Less input, with Operation choosing the result'],
-   ['img/cpu/overflow.png','Overflow_Detection: a small gate circuit that flags signed overflow from the sign bits of A, B and the sum. The top ALU bit needs it'],
-   ['img/cpu/alu-1bit-msb.png','ALU_1bit_MSB: the same slice as ALU_1bit, plus the Set output for set-less-than and Overflow_Detection built in. This is bit 31'],
+   ['img/cpu/alu-1bit-msb.png','ALU_1bit_MSB: the same slice as ALU_1bit, made for bit 31. It adds the Set output for set-less-than and an Overflow_Detection block (next picture)'],
+   ['img/cpu/overflow.png','Overflow_Detection: the block inside ALU_1bit_MSB. A few gates flag signed overflow from the sign bits of A, B and the sum'],
    ['img/cpu/alu-32bit.svg','ALU_32bit: 31 ALU_1bit slices chained by their carries, with ALU_1bit_MSB on top, a negative flag and a 32-input NOR for the zero flag (full view, drawn from my .circ file)'],
    ['img/cpu/alu-test.png','ALU_TEST: a test bench for ALU_32bit, to check every operation before using it in the CPU'],
    ['img/cpu/register.svg','REGISTER_FLIPFLOP: the storage building block. One 32-bit register made of 32 D flip-flops, with a Load mux that keeps the old value or takes the new one (full view, drawn from my .circ file)'],
