@@ -1,0 +1,1626 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-44 -30 1511.0 7770" width="1511.0" height="7770" font-family="Arial,Helvetica,sans-serif">
+<defs><pattern id="d" width="10" height="10" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="1.4" height="1.4" fill="#c8c8c8"/></pattern></defs>
+<rect x="-44" y="-30" width="1511.0" height="7770" fill="#fff"/><rect x="-44" y="-30" width="1511.0" height="7770" fill="url(#d)"/>
+<text x="-24" y="4" font-size="22" font-weight="bold" fill="#222">ALU_32bit</text>
+<line x1="100" y1="110" x2="240" y2="110" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="100" y1="150" x2="210" y2="150" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1000" y1="6500" x2="1000" y2="7360" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1000" y1="6500" x2="1390" y2="6500" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1000" y1="7480" x2="1000" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1000" y1="7480" x2="1240" y2="7480" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1010" y1="7490" x2="1010" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1010" y1="7490" x2="1260" y2="7490" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1020" y1="6530" x2="1020" y2="7370" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1020" y1="6530" x2="1390" y2="6530" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1020" y1="7500" x2="1020" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1020" y1="7500" x2="1280" y2="7500" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1030" y1="7510" x2="1030" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1030" y1="7510" x2="1300" y2="7510" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1040" y1="6560" x2="1040" y2="7380" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1040" y1="6560" x2="1390" y2="6560" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1040" y1="7520" x2="1040" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1040" y1="7520" x2="1320" y2="7520" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1050" y1="7530" x2="1050" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1050" y1="7530" x2="1340" y2="7530" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1060" y1="6590" x2="1060" y2="7390" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1060" y1="6590" x2="1390" y2="6590" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1060" y1="7540" x2="1060" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1060" y1="7540" x2="1360" y2="7540" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1080" y1="6620" x2="1080" y2="7400" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1080" y1="6620" x2="1390" y2="6620" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1100" y1="6650" x2="1100" y2="7410" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1100" y1="6650" x2="1390" y2="6650" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1120" y1="6680" x2="1120" y2="7420" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1120" y1="6680" x2="1390" y2="6680" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1140" y1="6710" x2="1140" y2="7430" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1140" y1="6710" x2="1390" y2="6710" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1160" y1="6740" x2="1160" y2="7440" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1160" y1="6740" x2="1390" y2="6740" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1180" y1="6770" x2="1180" y2="7450" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1180" y1="6770" x2="1390" y2="6770" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1200" y1="6800" x2="1200" y2="7460" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1200" y1="6800" x2="1390" y2="6800" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1220" y1="6830" x2="1220" y2="7470" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1220" y1="6830" x2="1390" y2="6830" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1240" y1="6860" x2="1240" y2="7480" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1240" y1="6860" x2="1390" y2="6860" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1260" y1="6890" x2="1260" y2="7490" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1260" y1="6890" x2="1390" y2="6890" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1280" y1="6920" x2="1280" y2="7500" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1280" y1="6920" x2="1390" y2="6920" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1300" y1="6950" x2="1300" y2="7510" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1300" y1="6950" x2="1390" y2="6950" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1320" y1="6980" x2="1320" y2="7520" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1320" y1="6980" x2="1390" y2="6980" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1340" y1="7010" x2="1340" y2="7530" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1340" y1="7010" x2="1390" y2="7010" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1360" y1="7040" x2="1360" y2="7540" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1360" y1="7040" x2="1390" y2="7040" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="140" y1="230" x2="140" y2="5880" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="140" y1="230" x2="330" y2="230" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="140" y1="5880" x2="630" y2="5880" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="180" y1="1010" x2="180" y2="1180" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="1010" x2="330" y2="1010" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="1180" x2="180" y2="1350" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="1180" x2="330" y2="1180" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="130" x2="180" y2="310" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="130" x2="330" y2="130" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="1350" x2="180" y2="1530" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="1350" x2="330" y2="1350" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="1530" x2="180" y2="1710" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="1530" x2="330" y2="1530" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="1710" x2="180" y2="1880" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="1710" x2="330" y2="1710" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="1880" x2="180" y2="2050" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="1880" x2="330" y2="1880" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="2050" x2="180" y2="2240" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="2050" x2="330" y2="2050" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="2240" x2="180" y2="2420" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="2240" x2="330" y2="2240" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="2420" x2="180" y2="2590" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="2420" x2="330" y2="2420" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="2590" x2="180" y2="2760" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="2590" x2="330" y2="2590" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="2760" x2="180" y2="2940" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="2760" x2="330" y2="2760" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="2940" x2="180" y2="3120" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="2940" x2="330" y2="2940" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="310" x2="180" y2="480" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="310" x2="330" y2="310" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="3120" x2="180" y2="3290" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="3120" x2="330" y2="3120" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="3290" x2="180" y2="3460" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="3290" x2="330" y2="3290" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="3460" x2="180" y2="3640" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="3460" x2="330" y2="3460" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="3640" x2="180" y2="3820" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="3640" x2="330" y2="3640" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="3820" x2="180" y2="3990" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="3820" x2="330" y2="3820" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="3990" x2="180" y2="4160" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="3990" x2="330" y2="3990" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="4160" x2="180" y2="4340" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="4160" x2="330" y2="4160" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="4340" x2="180" y2="4520" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="4340" x2="330" y2="4340" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="4520" x2="180" y2="4690" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="4520" x2="330" y2="4520" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="4690" x2="180" y2="4860" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="4690" x2="330" y2="4690" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="480" x2="180" y2="650" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="480" x2="330" y2="480" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="4860" x2="180" y2="5050" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="4860" x2="330" y2="4860" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="5050" x2="180" y2="5230" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="5050" x2="330" y2="5050" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="5230" x2="180" y2="5400" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="5230" x2="330" y2="5230" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="5400" x2="180" y2="5580" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="5400" x2="330" y2="5400" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="5580" x2="330" y2="5580" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="650" x2="180" y2="830" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="650" x2="330" y2="650" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="70" x2="180" y2="130" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="830" x2="180" y2="1010" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="830" x2="330" y2="830" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+<line x1="210" y1="1030" x2="210" y2="1200" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="1030" x2="330" y2="1030" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="1200" x2="210" y2="1370" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="1200" x2="330" y2="1200" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="1370" x2="210" y2="1550" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="1370" x2="330" y2="1370" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="150" x2="210" y2="330" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="150" x2="330" y2="150" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="1550" x2="210" y2="1730" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="1550" x2="330" y2="1550" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="1730" x2="210" y2="1900" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="1730" x2="330" y2="1730" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="1900" x2="210" y2="2070" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="1900" x2="330" y2="1900" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="2070" x2="210" y2="2260" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="2070" x2="330" y2="2070" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="2260" x2="210" y2="2440" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="2260" x2="330" y2="2260" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="2440" x2="210" y2="2610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="2440" x2="330" y2="2440" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="2610" x2="210" y2="2780" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="2610" x2="330" y2="2610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="2780" x2="210" y2="2960" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="2780" x2="330" y2="2780" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="2960" x2="210" y2="3140" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="2960" x2="330" y2="2960" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="3140" x2="210" y2="3310" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="3140" x2="330" y2="3140" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="330" x2="210" y2="500" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="330" x2="330" y2="330" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="3310" x2="210" y2="3480" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="3310" x2="330" y2="3310" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="3480" x2="210" y2="3660" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="3480" x2="330" y2="3480" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="3660" x2="210" y2="3840" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="3660" x2="330" y2="3660" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="3840" x2="210" y2="4010" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="3840" x2="330" y2="3840" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="4010" x2="210" y2="4180" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="4010" x2="330" y2="4010" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="4180" x2="210" y2="4360" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="4180" x2="330" y2="4180" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="4360" x2="210" y2="4540" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="4360" x2="330" y2="4360" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="4540" x2="210" y2="4710" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="4540" x2="330" y2="4540" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="4710" x2="210" y2="4880" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="4710" x2="330" y2="4710" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="4880" x2="210" y2="5070" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="4880" x2="330" y2="4880" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="500" x2="210" y2="670" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="500" x2="330" y2="500" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="5070" x2="210" y2="5250" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="5070" x2="330" y2="5070" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="5250" x2="210" y2="5420" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="5250" x2="330" y2="5250" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="5420" x2="210" y2="5600" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="5420" x2="330" y2="5420" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="5600" x2="330" y2="5600" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="670" x2="210" y2="850" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="670" x2="330" y2="670" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="850" x2="210" y2="1030" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="850" x2="330" y2="850" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="110" x2="240" y2="170" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="110" x2="330" y2="110" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="1160" x2="240" y2="1330" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="1160" x2="330" y2="1160" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="1330" x2="240" y2="1510" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="1330" x2="330" y2="1330" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="1510" x2="240" y2="1690" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="1510" x2="330" y2="1510" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="1690" x2="240" y2="1860" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="1690" x2="330" y2="1690" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="170" x2="240" y2="290" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="170" x2="330" y2="170" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="1860" x2="240" y2="2030" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="1860" x2="330" y2="1860" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="2030" x2="240" y2="2220" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="2030" x2="330" y2="2030" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="2220" x2="240" y2="2400" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="2220" x2="330" y2="2220" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="2400" x2="240" y2="2570" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="2400" x2="330" y2="2400" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="2570" x2="240" y2="2740" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="2570" x2="330" y2="2570" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="2740" x2="240" y2="2920" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="2740" x2="330" y2="2740" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="290" x2="240" y2="460" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="290" x2="330" y2="290" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="2920" x2="240" y2="3100" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="2920" x2="330" y2="2920" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="3100" x2="240" y2="3270" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="3100" x2="330" y2="3100" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="3270" x2="240" y2="3440" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="3270" x2="330" y2="3270" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="3440" x2="240" y2="3620" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="3440" x2="330" y2="3440" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="3620" x2="240" y2="3800" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="3620" x2="330" y2="3620" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="3800" x2="240" y2="3970" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="3800" x2="330" y2="3800" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="3970" x2="240" y2="4140" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="3970" x2="330" y2="3970" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="4140" x2="240" y2="4320" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="4140" x2="330" y2="4140" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="4320" x2="240" y2="4500" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="4320" x2="330" y2="4320" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="4500" x2="240" y2="4670" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="4500" x2="330" y2="4500" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="460" x2="240" y2="630" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="460" x2="330" y2="460" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="4670" x2="240" y2="4840" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="4670" x2="330" y2="4670" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="4840" x2="240" y2="5030" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="4840" x2="330" y2="4840" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="5030" x2="240" y2="5210" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="5030" x2="330" y2="5030" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="5210" x2="240" y2="5380" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="5210" x2="330" y2="5210" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="5380" x2="240" y2="5560" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="5380" x2="330" y2="5380" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="5560" x2="260" y2="5560" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="630" x2="240" y2="810" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="630" x2="330" y2="630" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="810" x2="240" y2="990" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="810" x2="330" y2="810" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="990" x2="240" y2="1160" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="990" x2="330" y2="990" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="260" y1="5560" x2="260" y2="5940" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="260" y1="5560" x2="330" y2="5560" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="260" y1="5940" x2="290" y2="5940" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="290" y1="350" x2="300" y2="350" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="290" y1="410" x2="290" y2="430" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="290" y1="410" x2="330" y2="410" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="290" y1="5940" x2="290" y2="5980" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="300" y1="1980" x2="300" y2="1990" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="300" y1="1980" x2="330" y2="1980" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="300" y1="350" x2="300" y2="370" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="300" y1="370" x2="330" y2="370" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="300" y1="390" x2="330" y2="390" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="300" y1="580" x2="300" y2="590" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="300" y1="580" x2="330" y2="580" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1050" x2="330" y2="1050" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1110" x2="310" y2="1120" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1110" x2="330" y2="1110" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1150" x2="310" y2="1220" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1150" x2="550" y2="1150" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1220" x2="330" y2="1220" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1280" x2="310" y2="1290" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1280" x2="330" y2="1280" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1320" x2="310" y2="1390" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1320" x2="550" y2="1320" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1390" x2="330" y2="1390" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1450" x2="310" y2="1460" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1450" x2="330" y2="1450" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1490" x2="310" y2="1570" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1490" x2="550" y2="1490" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1570" x2="330" y2="1570" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1630" x2="310" y2="1650" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1630" x2="330" y2="1630" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1670" x2="310" y2="1750" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1670" x2="550" y2="1670" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1750" x2="330" y2="1750" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1810" x2="310" y2="1830" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1810" x2="330" y2="1810" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1850" x2="310" y2="1920" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1850" x2="550" y2="1850" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="1920" x2="330" y2="1920" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2020" x2="310" y2="2090" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2020" x2="550" y2="2020" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2090" x2="330" y2="2090" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2150" x2="310" y2="2160" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2150" x2="330" y2="2150" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2200" x2="310" y2="2280" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2200" x2="550" y2="2200" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2280" x2="330" y2="2280" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2340" x2="310" y2="2350" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2340" x2="330" y2="2340" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2380" x2="310" y2="2460" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2380" x2="550" y2="2380" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2460" x2="330" y2="2460" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2520" x2="310" y2="2530" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2520" x2="330" y2="2520" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2560" x2="310" y2="2630" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2560" x2="550" y2="2560" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2630" x2="330" y2="2630" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2690" x2="310" y2="2700" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2690" x2="330" y2="2690" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="270" x2="310" y2="350" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="270" x2="550" y2="270" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2730" x2="310" y2="2800" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2730" x2="550" y2="2730" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2800" x2="330" y2="2800" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2860" x2="310" y2="2870" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2860" x2="330" y2="2860" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2900" x2="310" y2="2980" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2900" x2="550" y2="2900" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="2980" x2="330" y2="2980" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3040" x2="310" y2="3050" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3040" x2="330" y2="3040" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3080" x2="310" y2="3160" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3080" x2="550" y2="3080" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3160" x2="330" y2="3160" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3220" x2="310" y2="3230" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3220" x2="330" y2="3220" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3260" x2="310" y2="3330" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3260" x2="550" y2="3260" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3330" x2="330" y2="3330" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3390" x2="310" y2="3400" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3390" x2="330" y2="3390" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3420" x2="310" y2="3500" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3420" x2="550" y2="3420" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="350" x2="330" y2="350" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3500" x2="330" y2="3500" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3560" x2="310" y2="3570" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3560" x2="330" y2="3560" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3600" x2="310" y2="3680" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3600" x2="550" y2="3600" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3680" x2="330" y2="3680" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3740" x2="310" y2="3750" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3740" x2="330" y2="3740" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3780" x2="310" y2="3860" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3780" x2="550" y2="3780" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3860" x2="330" y2="3860" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3920" x2="310" y2="3930" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3920" x2="330" y2="3920" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3960" x2="310" y2="4030" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="3960" x2="550" y2="3960" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4030" x2="330" y2="4030" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4090" x2="310" y2="4100" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4090" x2="330" y2="4090" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4130" x2="310" y2="4200" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4130" x2="550" y2="4130" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4200" x2="330" y2="4200" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4260" x2="310" y2="4270" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4260" x2="330" y2="4260" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4300" x2="310" y2="4380" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4300" x2="550" y2="4300" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4380" x2="330" y2="4380" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4440" x2="310" y2="4450" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4440" x2="330" y2="4440" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4480" x2="310" y2="4560" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4480" x2="550" y2="4480" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="450" x2="310" y2="520" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="450" x2="550" y2="450" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4560" x2="330" y2="4560" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4620" x2="310" y2="4630" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4620" x2="330" y2="4620" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4650" x2="310" y2="4730" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4650" x2="550" y2="4650" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4730" x2="330" y2="4730" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4790" x2="310" y2="4800" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4790" x2="330" y2="4790" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4830" x2="310" y2="4900" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4830" x2="550" y2="4830" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4900" x2="330" y2="4900" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4960" x2="310" y2="4970" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="4960" x2="330" y2="4960" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="5150" x2="310" y2="5170" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="5150" x2="330" y2="5150" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="520" x2="330" y2="520" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="5330" x2="310" y2="5350" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="5330" x2="330" y2="5330" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="5500" x2="310" y2="5520" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="5500" x2="330" y2="5500" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="5680" x2="310" y2="5700" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="5680" x2="330" y2="5680" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="6030" x2="500" y2="6030" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="620" x2="310" y2="690" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="620" x2="550" y2="620" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="690" x2="330" y2="690" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="750" x2="310" y2="760" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="750" x2="330" y2="750" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="790" x2="310" y2="870" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="790" x2="550" y2="790" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="870" x2="330" y2="870" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="930" x2="310" y2="940" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="930" x2="330" y2="930" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="980" x2="310" y2="1050" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="310" y1="980" x2="550" y2="980" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="320" y1="5000" x2="320" y2="5090" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="320" y1="5000" x2="550" y2="5000" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="320" y1="5090" x2="330" y2="5090" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="320" y1="5190" x2="320" y2="5270" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="320" y1="5190" x2="550" y2="5190" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="320" y1="5270" x2="330" y2="5270" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="320" y1="5370" x2="320" y2="5440" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="320" y1="5370" x2="550" y2="5370" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="320" y1="5440" x2="330" y2="5440" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="320" y1="5540" x2="320" y2="5620" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="320" y1="5540" x2="550" y2="5540" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="320" y1="5620" x2="330" y2="5620" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="330" y1="5940" x2="330" y2="5980" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="330" y1="5940" x2="570" y2="5940" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="1010" x2="550" y2="1150" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="110" x2="610" y2="110" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="1160" x2="660" y2="1160" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="1180" x2="550" y2="1320" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="130" x2="550" y2="270" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="1330" x2="680" y2="1330" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="1350" x2="550" y2="1490" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="1510" x2="690" y2="1510" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="1530" x2="550" y2="1670" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="1690" x2="680" y2="1690" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="1710" x2="550" y2="1850" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="1860" x2="690" y2="1860" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="1880" x2="550" y2="2020" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="2030" x2="690" y2="2030" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="2050" x2="550" y2="2200" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="2220" x2="690" y2="2220" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="2240" x2="550" y2="2380" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="2400" x2="690" y2="2400" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="2420" x2="550" y2="2560" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="2570" x2="680" y2="2570" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="2590" x2="550" y2="2730" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="2740" x2="700" y2="2740" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="2760" x2="550" y2="2900" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="290" x2="630" y2="290" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="2920" x2="700" y2="2920" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="2940" x2="550" y2="3080" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="310" x2="550" y2="450" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="3100" x2="710" y2="3100" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="3120" x2="550" y2="3260" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="3270" x2="710" y2="3270" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="3290" x2="550" y2="3420" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="3440" x2="720" y2="3440" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="3460" x2="550" y2="3600" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="3620" x2="700" y2="3620" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="3640" x2="550" y2="3780" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="3800" x2="700" y2="3800" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="3820" x2="550" y2="3960" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="3970" x2="700" y2="3970" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="3990" x2="550" y2="4130" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="4140" x2="700" y2="4140" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="4160" x2="550" y2="4300" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="4320" x2="670" y2="4320" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="4340" x2="550" y2="4480" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="4500" x2="670" y2="4500" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="4520" x2="550" y2="4650" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="460" x2="640" y2="460" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="4670" x2="670" y2="4670" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="4690" x2="550" y2="4830" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="480" x2="550" y2="620" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="4840" x2="680" y2="4840" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="4860" x2="550" y2="5000" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="5020" x2="550" y2="5030" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="5020" x2="710" y2="5020" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="5050" x2="550" y2="5190" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="5210" x2="700" y2="5210" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="5230" x2="550" y2="5370" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="5380" x2="720" y2="5380" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="5400" x2="550" y2="5540" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="5560" x2="570" y2="5560" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="5580" x2="640" y2="5580" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="5600" x2="630" y2="5600" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="5620" x2="730" y2="5620" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="630" x2="650" y2="630" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="650" x2="550" y2="790" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="810" x2="650" y2="810" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="830" x2="550" y2="980" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="550" y1="990" x2="660" y2="990" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="570" y1="5560" x2="570" y2="5940" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="570" y1="5560" x2="720" y2="5560" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="630" y1="5600" x2="630" y2="5880" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="5620" x2="730" y2="5630" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6110" x2="740" y2="6110" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6140" x2="760" y2="6140" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6170" x2="780" y2="6170" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6200" x2="800" y2="6200" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6230" x2="820" y2="6230" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6260" x2="840" y2="6260" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6290" x2="860" y2="6290" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6320" x2="880" y2="6320" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6350" x2="900" y2="6350" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6380" x2="920" y2="6380" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6410" x2="940" y2="6410" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6440" x2="960" y2="6440" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6470" x2="980" y2="6470" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6500" x2="1000" y2="6500" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6530" x2="1020" y2="6530" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6560" x2="1040" y2="6560" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6590" x2="1060" y2="6590" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6620" x2="1080" y2="6620" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6650" x2="1100" y2="6650" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6680" x2="1120" y2="6680" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6710" x2="1140" y2="6710" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6740" x2="1160" y2="6740" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6770" x2="1180" y2="6770" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6800" x2="1200" y2="6800" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6830" x2="1220" y2="6830" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6860" x2="1240" y2="6860" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6890" x2="1260" y2="6890" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6920" x2="1280" y2="6920" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6950" x2="1300" y2="6950" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="6980" x2="1320" y2="6980" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="7010" x2="1340" y2="7010" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="730" y1="7040" x2="1360" y2="7040" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="740" y1="6110" x2="1390" y2="6110" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="740" y1="6110" x2="740" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="750" y1="7240" x2="750" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="750" y1="7240" x2="760" y2="7240" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="760" y1="6140" x2="1390" y2="6140" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="760" y1="6140" x2="760" y2="7240" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="760" y1="7250" x2="760" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="760" y1="7250" x2="780" y2="7250" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="770" y1="7260" x2="770" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="770" y1="7260" x2="800" y2="7260" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="780" y1="6170" x2="1390" y2="6170" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="780" y1="6170" x2="780" y2="7250" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="780" y1="7270" x2="780" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="780" y1="7270" x2="820" y2="7270" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="790" y1="7280" x2="790" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="790" y1="7280" x2="840" y2="7280" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="800" y1="6200" x2="1390" y2="6200" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="800" y1="6200" x2="800" y2="7260" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="800" y1="7290" x2="800" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="800" y1="7290" x2="860" y2="7290" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="810" y1="7300" x2="810" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="810" y1="7300" x2="880" y2="7300" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="820" y1="6230" x2="1390" y2="6230" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="820" y1="6230" x2="820" y2="7270" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="820" y1="7310" x2="820" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="820" y1="7310" x2="900" y2="7310" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="830" y1="7320" x2="830" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="830" y1="7320" x2="920" y2="7320" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="840" y1="6260" x2="1390" y2="6260" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="840" y1="6260" x2="840" y2="7280" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="840" y1="7330" x2="840" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="840" y1="7330" x2="940" y2="7330" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="850" y1="7340" x2="850" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="850" y1="7340" x2="960" y2="7340" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="860" y1="6290" x2="1390" y2="6290" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="860" y1="6290" x2="860" y2="7290" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="860" y1="7350" x2="860" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="860" y1="7350" x2="980" y2="7350" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="870" y1="7360" x2="1000" y2="7360" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="870" y1="7360" x2="870" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="880" y1="6320" x2="1390" y2="6320" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="880" y1="6320" x2="880" y2="7300" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="880" y1="7370" x2="1020" y2="7370" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="880" y1="7370" x2="880" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="890" y1="7380" x2="1040" y2="7380" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="890" y1="7380" x2="890" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="900" y1="6350" x2="1390" y2="6350" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="900" y1="6350" x2="900" y2="7310" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="900" y1="7670" x2="900" y2="7700" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="910" y1="7390" x2="1060" y2="7390" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="910" y1="7390" x2="910" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="920" y1="6380" x2="1390" y2="6380" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="920" y1="6380" x2="920" y2="7320" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="920" y1="7400" x2="1080" y2="7400" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="920" y1="7400" x2="920" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="930" y1="7410" x2="1100" y2="7410" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="930" y1="7410" x2="930" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="940" y1="6410" x2="1390" y2="6410" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="940" y1="6410" x2="940" y2="7330" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="940" y1="7420" x2="1120" y2="7420" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="940" y1="7420" x2="940" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="950" y1="7430" x2="1140" y2="7430" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="950" y1="7430" x2="950" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="960" y1="6440" x2="1390" y2="6440" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="960" y1="6440" x2="960" y2="7340" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="960" y1="7440" x2="1160" y2="7440" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="960" y1="7440" x2="960" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="970" y1="7450" x2="1180" y2="7450" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="970" y1="7450" x2="970" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="980" y1="6470" x2="1390" y2="6470" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="980" y1="6470" x2="980" y2="7350" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="980" y1="7460" x2="1200" y2="7460" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="980" y1="7460" x2="980" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="990" y1="7470" x2="1220" y2="7470" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="990" y1="7470" x2="990" y2="7610" stroke="#0a6b0a" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="240" cy="110" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="150" r="4" fill="#0a6b0a"/>
+<circle cx="1000" cy="6500" r="4" fill="#0a6b0a"/>
+<circle cx="1020" cy="6530" r="4" fill="#0a6b0a"/>
+<circle cx="1040" cy="6560" r="4" fill="#0a6b0a"/>
+<circle cx="1060" cy="6590" r="4" fill="#0a6b0a"/>
+<circle cx="1080" cy="6620" r="4" fill="#0a6b0a"/>
+<circle cx="1100" cy="6650" r="4" fill="#0a6b0a"/>
+<circle cx="1120" cy="6680" r="4" fill="#0a6b0a"/>
+<circle cx="1140" cy="6710" r="4" fill="#0a6b0a"/>
+<circle cx="1160" cy="6740" r="4" fill="#0a6b0a"/>
+<circle cx="1180" cy="6770" r="4" fill="#0a6b0a"/>
+<circle cx="1200" cy="6800" r="4" fill="#0a6b0a"/>
+<circle cx="1220" cy="6830" r="4" fill="#0a6b0a"/>
+<circle cx="1240" cy="6860" r="4" fill="#0a6b0a"/>
+<circle cx="1260" cy="6890" r="4" fill="#0a6b0a"/>
+<circle cx="1280" cy="6920" r="4" fill="#0a6b0a"/>
+<circle cx="1300" cy="6950" r="4" fill="#0a6b0a"/>
+<circle cx="1320" cy="6980" r="4" fill="#0a6b0a"/>
+<circle cx="1340" cy="7010" r="4" fill="#0a6b0a"/>
+<circle cx="1360" cy="7040" r="4" fill="#0a6b0a"/>
+<circle cx="180" cy="1010" r="5" fill="#111"/>
+<circle cx="180" cy="1180" r="5" fill="#111"/>
+<circle cx="180" cy="1350" r="5" fill="#111"/>
+<circle cx="180" cy="130" r="5" fill="#111"/>
+<circle cx="180" cy="310" r="5" fill="#111"/>
+<circle cx="180" cy="1530" r="5" fill="#111"/>
+<circle cx="180" cy="1710" r="5" fill="#111"/>
+<circle cx="180" cy="1880" r="5" fill="#111"/>
+<circle cx="180" cy="2050" r="5" fill="#111"/>
+<circle cx="180" cy="2240" r="5" fill="#111"/>
+<circle cx="180" cy="2420" r="5" fill="#111"/>
+<circle cx="180" cy="2590" r="5" fill="#111"/>
+<circle cx="180" cy="2760" r="5" fill="#111"/>
+<circle cx="180" cy="2940" r="5" fill="#111"/>
+<circle cx="180" cy="3120" r="5" fill="#111"/>
+<circle cx="180" cy="480" r="5" fill="#111"/>
+<circle cx="180" cy="3290" r="5" fill="#111"/>
+<circle cx="180" cy="3460" r="5" fill="#111"/>
+<circle cx="180" cy="3640" r="5" fill="#111"/>
+<circle cx="180" cy="3820" r="5" fill="#111"/>
+<circle cx="180" cy="3990" r="5" fill="#111"/>
+<circle cx="180" cy="4160" r="5" fill="#111"/>
+<circle cx="180" cy="4340" r="5" fill="#111"/>
+<circle cx="180" cy="4520" r="5" fill="#111"/>
+<circle cx="180" cy="4690" r="5" fill="#111"/>
+<circle cx="180" cy="4860" r="5" fill="#111"/>
+<circle cx="180" cy="650" r="5" fill="#111"/>
+<circle cx="180" cy="5050" r="5" fill="#111"/>
+<circle cx="180" cy="5230" r="5" fill="#111"/>
+<circle cx="180" cy="5400" r="5" fill="#111"/>
+<circle cx="180" cy="830" r="5" fill="#111"/>
+<circle cx="210" cy="1030" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="1200" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="1370" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="1550" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="330" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="1730" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="1900" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="2070" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="2260" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="2440" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="2610" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="2780" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="2960" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="3140" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="3310" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="500" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="3480" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="3660" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="3840" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="4010" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="4180" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="4360" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="4540" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="4710" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="4880" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="5070" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="670" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="5250" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="5420" r="4" fill="#0a6b0a"/>
+<circle cx="210" cy="850" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="170" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="1160" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="1330" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="1510" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="1690" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="1860" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="290" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="2030" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="2220" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="2400" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="2570" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="2740" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="2920" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="460" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="3100" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="3270" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="3440" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="3620" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="3800" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="3970" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="4140" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="4320" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="4500" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="4670" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="630" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="4840" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="5030" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="5210" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="5380" r="4" fill="#0a6b0a"/>
+<circle cx="260" cy="5560" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="810" r="4" fill="#0a6b0a"/>
+<circle cx="240" cy="990" r="4" fill="#0a6b0a"/>
+<circle cx="570" cy="5560" r="4" fill="#0a6b0a"/>
+<circle cx="740" cy="6110" r="4" fill="#0a6b0a"/>
+<circle cx="760" cy="6140" r="4" fill="#0a6b0a"/>
+<circle cx="780" cy="6170" r="4" fill="#0a6b0a"/>
+<circle cx="800" cy="6200" r="4" fill="#0a6b0a"/>
+<circle cx="820" cy="6230" r="4" fill="#0a6b0a"/>
+<circle cx="840" cy="6260" r="4" fill="#0a6b0a"/>
+<circle cx="860" cy="6290" r="4" fill="#0a6b0a"/>
+<circle cx="880" cy="6320" r="4" fill="#0a6b0a"/>
+<circle cx="900" cy="6350" r="4" fill="#0a6b0a"/>
+<circle cx="920" cy="6380" r="4" fill="#0a6b0a"/>
+<circle cx="940" cy="6410" r="4" fill="#0a6b0a"/>
+<circle cx="960" cy="6440" r="4" fill="#0a6b0a"/>
+<circle cx="980" cy="6470" r="4" fill="#0a6b0a"/>
+<polygon points="100,110 94,100.0 72,100.0 72,120.0 94,120.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="83.0" y="114" font-size="9" fill="#555" text-anchor="middle">0</text>
+<text x="68" y="115" font-size="13" fill="#1a3fd6" text-anchor="end" font-weight="bold">BInvert</text>
+<polygon points="100,150 94,140.0 72,140.0 72,160.0 94,160.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="83.0" y="154" font-size="9" fill="#555" text-anchor="middle">0</text>
+<text x="68" y="155" font-size="13" fill="#1a3fd6" text-anchor="end" font-weight="bold">AInvert</text>
+<polygon points="1390,6110 1398,6101.0 1421,6101.0 1421,6119.0 1398,6119.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1409.5" y="6114" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R0</text>
+<polygon points="1390,6140 1398,6131.0 1421,6131.0 1421,6149.0 1398,6149.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1409.5" y="6144" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R1</text>
+<polygon points="1390,6170 1398,6161.0 1421,6161.0 1421,6179.0 1398,6179.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1409.5" y="6174" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R2</text>
+<polygon points="1390,6200 1398,6191.0 1421,6191.0 1421,6209.0 1398,6209.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1409.5" y="6204" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R3</text>
+<polygon points="1390,6230 1398,6221.0 1421,6221.0 1421,6239.0 1398,6239.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1409.5" y="6234" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R4</text>
+<polygon points="1390,6260 1398,6251.0 1421,6251.0 1421,6269.0 1398,6269.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1409.5" y="6264" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R5</text>
+<polygon points="1390,6290 1398,6281.0 1421,6281.0 1421,6299.0 1398,6299.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1409.5" y="6294" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R6</text>
+<polygon points="1390,6320 1398,6311.0 1421,6311.0 1421,6329.0 1398,6329.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1409.5" y="6324" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R7</text>
+<polygon points="1390,6350 1398,6341.0 1421,6341.0 1421,6359.0 1398,6359.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1409.5" y="6354" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R8</text>
+<polygon points="1390,6380 1398,6371.0 1421,6371.0 1421,6389.0 1398,6389.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1409.5" y="6384" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R9</text>
+<polygon points="1390,6410 1398,6401.0 1427,6401.0 1427,6419.0 1398,6419.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6414" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R10</text>
+<polygon points="1390,6440 1398,6431.0 1427,6431.0 1427,6449.0 1398,6449.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6444" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R11</text>
+<polygon points="1390,6470 1398,6461.0 1427,6461.0 1427,6479.0 1398,6479.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6474" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R12</text>
+<polygon points="1390,6500 1398,6491.0 1427,6491.0 1427,6509.0 1398,6509.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6504" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R13</text>
+<polygon points="1390,6530 1398,6521.0 1427,6521.0 1427,6539.0 1398,6539.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6534" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R14</text>
+<polygon points="1390,6560 1398,6551.0 1427,6551.0 1427,6569.0 1398,6569.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6564" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R15</text>
+<polygon points="1390,6590 1398,6581.0 1427,6581.0 1427,6599.0 1398,6599.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6594" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R16</text>
+<polygon points="1390,6620 1398,6611.0 1427,6611.0 1427,6629.0 1398,6629.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6624" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R17</text>
+<polygon points="1390,6650 1398,6641.0 1427,6641.0 1427,6659.0 1398,6659.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6654" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R18</text>
+<polygon points="1390,6680 1398,6671.0 1427,6671.0 1427,6689.0 1398,6689.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6684" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R19</text>
+<polygon points="1390,6710 1398,6701.0 1427,6701.0 1427,6719.0 1398,6719.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6714" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R20</text>
+<polygon points="1390,6740 1398,6731.0 1427,6731.0 1427,6749.0 1398,6749.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6744" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R21</text>
+<polygon points="1390,6770 1398,6761.0 1427,6761.0 1427,6779.0 1398,6779.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6774" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R22</text>
+<polygon points="1390,6800 1398,6791.0 1427,6791.0 1427,6809.0 1398,6809.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6804" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R23</text>
+<polygon points="1390,6830 1398,6821.0 1427,6821.0 1427,6839.0 1398,6839.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6834" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R24</text>
+<polygon points="1390,6860 1398,6851.0 1427,6851.0 1427,6869.0 1398,6869.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6864" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R25</text>
+<polygon points="1390,6890 1398,6881.0 1427,6881.0 1427,6899.0 1398,6899.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6894" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R26</text>
+<polygon points="1390,6920 1398,6911.0 1427,6911.0 1427,6929.0 1398,6929.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6924" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R27</text>
+<polygon points="1390,6950 1398,6941.0 1427,6941.0 1427,6959.0 1398,6959.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6954" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R28</text>
+<polygon points="1390,6980 1398,6971.0 1427,6971.0 1427,6989.0 1398,6989.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="6984" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R29</text>
+<polygon points="1390,7010 1398,7001.0 1427,7001.0 1427,7019.0 1398,7019.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="7014" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R30</text>
+<polygon points="1390,7040 1398,7031.0 1427,7031.0 1427,7049.0 1398,7049.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="1412.5" y="7044" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R31</text>
+<polygon points="150,7050 144,7040.0 52,7040.0 52,7060.0 144,7060.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="98.0" y="7054" font-size="9" fill="#555" text-anchor="middle">00000000</text>
+<text x="48" y="7055" font-size="13" fill="#1a3fd6" text-anchor="end" font-weight="bold">INPUT_A</text>
+<line x1="150" y1="7050" x2="160" y2="7040" stroke="#111" stroke-width="4"/><line x1="160" y1="6110" x2="160" y2="7040" stroke="#111" stroke-width="5"/>
+<line x1="160" y1="7040" x2="170" y2="7040" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="7010" x2="170" y2="7010" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6980" x2="170" y2="6980" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6950" x2="170" y2="6950" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6920" x2="170" y2="6920" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6890" x2="170" y2="6890" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6860" x2="170" y2="6860" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6830" x2="170" y2="6830" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6800" x2="170" y2="6800" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6770" x2="170" y2="6770" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6740" x2="170" y2="6740" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6710" x2="170" y2="6710" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6680" x2="170" y2="6680" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6650" x2="170" y2="6650" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6620" x2="170" y2="6620" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6590" x2="170" y2="6590" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6560" x2="170" y2="6560" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6530" x2="170" y2="6530" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6500" x2="170" y2="6500" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6470" x2="170" y2="6470" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6440" x2="170" y2="6440" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6410" x2="170" y2="6410" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6380" x2="170" y2="6380" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6350" x2="170" y2="6350" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6320" x2="170" y2="6320" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6290" x2="170" y2="6290" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6260" x2="170" y2="6260" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6230" x2="170" y2="6230" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6200" x2="170" y2="6200" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6170" x2="170" y2="6170" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6140" x2="170" y2="6140" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="160" y1="6110" x2="170" y2="6110" stroke="#0a6b0a" stroke-width="2.4"/>
+<polygon points="170,6110 178,6101.0 201,6101.0 201,6119.0 178,6119.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="189.5" y="6114" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A0</text>
+<polygon points="170,6140 178,6131.0 201,6131.0 201,6149.0 178,6149.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="189.5" y="6144" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A1</text>
+<polygon points="170,6170 178,6161.0 201,6161.0 201,6179.0 178,6179.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="189.5" y="6174" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A2</text>
+<polygon points="170,6200 178,6191.0 201,6191.0 201,6209.0 178,6209.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="189.5" y="6204" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A3</text>
+<polygon points="170,6230 178,6221.0 201,6221.0 201,6239.0 178,6239.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="189.5" y="6234" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A4</text>
+<polygon points="170,6260 178,6251.0 201,6251.0 201,6269.0 178,6269.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="189.5" y="6264" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A5</text>
+<polygon points="170,6290 178,6281.0 201,6281.0 201,6299.0 178,6299.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="189.5" y="6294" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A6</text>
+<polygon points="170,6320 178,6311.0 201,6311.0 201,6329.0 178,6329.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="189.5" y="6324" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A7</text>
+<polygon points="170,6350 178,6341.0 201,6341.0 201,6359.0 178,6359.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="189.5" y="6354" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A8</text>
+<polygon points="170,6380 178,6371.0 201,6371.0 201,6389.0 178,6389.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="189.5" y="6384" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A9</text>
+<polygon points="170,6410 178,6401.0 207,6401.0 207,6419.0 178,6419.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6414" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A10</text>
+<polygon points="170,6440 178,6431.0 207,6431.0 207,6449.0 178,6449.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6444" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A11</text>
+<polygon points="170,6470 178,6461.0 207,6461.0 207,6479.0 178,6479.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6474" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A12</text>
+<polygon points="170,6500 178,6491.0 207,6491.0 207,6509.0 178,6509.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6504" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A13</text>
+<polygon points="170,6530 178,6521.0 207,6521.0 207,6539.0 178,6539.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6534" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A14</text>
+<polygon points="170,6560 178,6551.0 207,6551.0 207,6569.0 178,6569.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6564" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A15</text>
+<polygon points="170,6590 178,6581.0 207,6581.0 207,6599.0 178,6599.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6594" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A16</text>
+<polygon points="170,6620 178,6611.0 207,6611.0 207,6629.0 178,6629.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6624" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A17</text>
+<polygon points="170,6650 178,6641.0 207,6641.0 207,6659.0 178,6659.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6654" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A18</text>
+<polygon points="170,6680 178,6671.0 207,6671.0 207,6689.0 178,6689.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6684" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A19</text>
+<polygon points="170,6710 178,6701.0 207,6701.0 207,6719.0 178,6719.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6714" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A20</text>
+<polygon points="170,6740 178,6731.0 207,6731.0 207,6749.0 178,6749.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6744" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A21</text>
+<polygon points="170,6770 178,6761.0 207,6761.0 207,6779.0 178,6779.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6774" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A22</text>
+<polygon points="170,6800 178,6791.0 207,6791.0 207,6809.0 178,6809.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6804" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A23</text>
+<polygon points="170,6830 178,6821.0 207,6821.0 207,6839.0 178,6839.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6834" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A24</text>
+<polygon points="170,6860 178,6851.0 207,6851.0 207,6869.0 178,6869.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6864" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A25</text>
+<polygon points="170,6890 178,6881.0 207,6881.0 207,6899.0 178,6899.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6894" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A26</text>
+<polygon points="170,6920 178,6911.0 207,6911.0 207,6929.0 178,6929.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6924" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A27</text>
+<polygon points="170,6950 178,6941.0 207,6941.0 207,6959.0 178,6959.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6954" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A28</text>
+<polygon points="170,6980 178,6971.0 207,6971.0 207,6989.0 178,6989.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="6984" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A29</text>
+<polygon points="170,7010 178,7001.0 207,7001.0 207,7019.0 178,7019.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="7014" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A30</text>
+<polygon points="170,7040 178,7031.0 207,7031.0 207,7049.0 178,7049.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="192.5" y="7044" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A31</text>
+<polygon points="180,70 174,60.0 142,60.0 142,80.0 174,80.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="158.0" y="74" font-size="9" fill="#555" text-anchor="middle">00</text>
+<text x="138" y="75" font-size="13" fill="#1a3fd6" text-anchor="end" font-weight="bold">Operation</text>
+<polygon points="290,350 282,341.0 259,341.0 259,359.0 282,359.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="270.5" y="354" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A1</text>
+<g transform="rotate(0 290 430)"><line x1="290" y1="430" x2="290" y2="438" stroke="#0a6b0a" stroke-width="2"/><line x1="282" y1="438" x2="298" y2="438" stroke="#000" stroke-width="2"/><line x1="285" y1="442" x2="295" y2="442" stroke="#000" stroke-width="2"/><line x1="288" y1="446" x2="292" y2="446" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 300 1990)"><line x1="300" y1="1990" x2="300" y2="1998" stroke="#0a6b0a" stroke-width="2"/><line x1="292" y1="1998" x2="308" y2="1998" stroke="#000" stroke-width="2"/><line x1="295" y1="2002" x2="305" y2="2002" stroke="#000" stroke-width="2"/><line x1="298" y1="2006" x2="302" y2="2006" stroke="#000" stroke-width="2"/></g>
+<polygon points="300,390 292,381.0 269,381.0 269,399.0 292,399.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="280.5" y="394" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B1</text>
+<g transform="rotate(0 300 590)"><line x1="300" y1="590" x2="300" y2="598" stroke="#0a6b0a" stroke-width="2"/><line x1="292" y1="598" x2="308" y2="598" stroke="#000" stroke-width="2"/><line x1="295" y1="602" x2="305" y2="602" stroke="#000" stroke-width="2"/><line x1="298" y1="606" x2="302" y2="606" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 1120)"><line x1="310" y1="1120" x2="310" y2="1128" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="1128" x2="318" y2="1128" stroke="#000" stroke-width="2"/><line x1="305" y1="1132" x2="315" y2="1132" stroke="#000" stroke-width="2"/><line x1="308" y1="1136" x2="312" y2="1136" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 1290)"><line x1="310" y1="1290" x2="310" y2="1298" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="1298" x2="318" y2="1298" stroke="#000" stroke-width="2"/><line x1="305" y1="1302" x2="315" y2="1302" stroke="#000" stroke-width="2"/><line x1="308" y1="1306" x2="312" y2="1306" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 1460)"><line x1="310" y1="1460" x2="310" y2="1468" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="1468" x2="318" y2="1468" stroke="#000" stroke-width="2"/><line x1="305" y1="1472" x2="315" y2="1472" stroke="#000" stroke-width="2"/><line x1="308" y1="1476" x2="312" y2="1476" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 1650)"><line x1="310" y1="1650" x2="310" y2="1658" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="1658" x2="318" y2="1658" stroke="#000" stroke-width="2"/><line x1="305" y1="1662" x2="315" y2="1662" stroke="#000" stroke-width="2"/><line x1="308" y1="1666" x2="312" y2="1666" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 1830)"><line x1="310" y1="1830" x2="310" y2="1838" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="1838" x2="318" y2="1838" stroke="#000" stroke-width="2"/><line x1="305" y1="1842" x2="315" y2="1842" stroke="#000" stroke-width="2"/><line x1="308" y1="1846" x2="312" y2="1846" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 2160)"><line x1="310" y1="2160" x2="310" y2="2168" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="2168" x2="318" y2="2168" stroke="#000" stroke-width="2"/><line x1="305" y1="2172" x2="315" y2="2172" stroke="#000" stroke-width="2"/><line x1="308" y1="2176" x2="312" y2="2176" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 2350)"><line x1="310" y1="2350" x2="310" y2="2358" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="2358" x2="318" y2="2358" stroke="#000" stroke-width="2"/><line x1="305" y1="2362" x2="315" y2="2362" stroke="#000" stroke-width="2"/><line x1="308" y1="2366" x2="312" y2="2366" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 2530)"><line x1="310" y1="2530" x2="310" y2="2538" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="2538" x2="318" y2="2538" stroke="#000" stroke-width="2"/><line x1="305" y1="2542" x2="315" y2="2542" stroke="#000" stroke-width="2"/><line x1="308" y1="2546" x2="312" y2="2546" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 2700)"><line x1="310" y1="2700" x2="310" y2="2708" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="2708" x2="318" y2="2708" stroke="#000" stroke-width="2"/><line x1="305" y1="2712" x2="315" y2="2712" stroke="#000" stroke-width="2"/><line x1="308" y1="2716" x2="312" y2="2716" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 2870)"><line x1="310" y1="2870" x2="310" y2="2878" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="2878" x2="318" y2="2878" stroke="#000" stroke-width="2"/><line x1="305" y1="2882" x2="315" y2="2882" stroke="#000" stroke-width="2"/><line x1="308" y1="2886" x2="312" y2="2886" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 3050)"><line x1="310" y1="3050" x2="310" y2="3058" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="3058" x2="318" y2="3058" stroke="#000" stroke-width="2"/><line x1="305" y1="3062" x2="315" y2="3062" stroke="#000" stroke-width="2"/><line x1="308" y1="3066" x2="312" y2="3066" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 3230)"><line x1="310" y1="3230" x2="310" y2="3238" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="3238" x2="318" y2="3238" stroke="#000" stroke-width="2"/><line x1="305" y1="3242" x2="315" y2="3242" stroke="#000" stroke-width="2"/><line x1="308" y1="3246" x2="312" y2="3246" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 3400)"><line x1="310" y1="3400" x2="310" y2="3408" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="3408" x2="318" y2="3408" stroke="#000" stroke-width="2"/><line x1="305" y1="3412" x2="315" y2="3412" stroke="#000" stroke-width="2"/><line x1="308" y1="3416" x2="312" y2="3416" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 3570)"><line x1="310" y1="3570" x2="310" y2="3578" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="3578" x2="318" y2="3578" stroke="#000" stroke-width="2"/><line x1="305" y1="3582" x2="315" y2="3582" stroke="#000" stroke-width="2"/><line x1="308" y1="3586" x2="312" y2="3586" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 3750)"><line x1="310" y1="3750" x2="310" y2="3758" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="3758" x2="318" y2="3758" stroke="#000" stroke-width="2"/><line x1="305" y1="3762" x2="315" y2="3762" stroke="#000" stroke-width="2"/><line x1="308" y1="3766" x2="312" y2="3766" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 3930)"><line x1="310" y1="3930" x2="310" y2="3938" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="3938" x2="318" y2="3938" stroke="#000" stroke-width="2"/><line x1="305" y1="3942" x2="315" y2="3942" stroke="#000" stroke-width="2"/><line x1="308" y1="3946" x2="312" y2="3946" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 4100)"><line x1="310" y1="4100" x2="310" y2="4108" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="4108" x2="318" y2="4108" stroke="#000" stroke-width="2"/><line x1="305" y1="4112" x2="315" y2="4112" stroke="#000" stroke-width="2"/><line x1="308" y1="4116" x2="312" y2="4116" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 4270)"><line x1="310" y1="4270" x2="310" y2="4278" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="4278" x2="318" y2="4278" stroke="#000" stroke-width="2"/><line x1="305" y1="4282" x2="315" y2="4282" stroke="#000" stroke-width="2"/><line x1="308" y1="4286" x2="312" y2="4286" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 4450)"><line x1="310" y1="4450" x2="310" y2="4458" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="4458" x2="318" y2="4458" stroke="#000" stroke-width="2"/><line x1="305" y1="4462" x2="315" y2="4462" stroke="#000" stroke-width="2"/><line x1="308" y1="4466" x2="312" y2="4466" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 4630)"><line x1="310" y1="4630" x2="310" y2="4638" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="4638" x2="318" y2="4638" stroke="#000" stroke-width="2"/><line x1="305" y1="4642" x2="315" y2="4642" stroke="#000" stroke-width="2"/><line x1="308" y1="4646" x2="312" y2="4646" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 4800)"><line x1="310" y1="4800" x2="310" y2="4808" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="4808" x2="318" y2="4808" stroke="#000" stroke-width="2"/><line x1="305" y1="4812" x2="315" y2="4812" stroke="#000" stroke-width="2"/><line x1="308" y1="4816" x2="312" y2="4816" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 4970)"><line x1="310" y1="4970" x2="310" y2="4978" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="4978" x2="318" y2="4978" stroke="#000" stroke-width="2"/><line x1="305" y1="4982" x2="315" y2="4982" stroke="#000" stroke-width="2"/><line x1="308" y1="4986" x2="312" y2="4986" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 5170)"><line x1="310" y1="5170" x2="310" y2="5178" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="5178" x2="318" y2="5178" stroke="#000" stroke-width="2"/><line x1="305" y1="5182" x2="315" y2="5182" stroke="#000" stroke-width="2"/><line x1="308" y1="5186" x2="312" y2="5186" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 5350)"><line x1="310" y1="5350" x2="310" y2="5358" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="5358" x2="318" y2="5358" stroke="#000" stroke-width="2"/><line x1="305" y1="5362" x2="315" y2="5362" stroke="#000" stroke-width="2"/><line x1="308" y1="5366" x2="312" y2="5366" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 5520)"><line x1="310" y1="5520" x2="310" y2="5528" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="5528" x2="318" y2="5528" stroke="#000" stroke-width="2"/><line x1="305" y1="5532" x2="315" y2="5532" stroke="#000" stroke-width="2"/><line x1="308" y1="5536" x2="312" y2="5536" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 5700)"><line x1="310" y1="5700" x2="310" y2="5708" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="5708" x2="318" y2="5708" stroke="#000" stroke-width="2"/><line x1="305" y1="5712" x2="315" y2="5712" stroke="#000" stroke-width="2"/><line x1="308" y1="5716" x2="312" y2="5716" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 760)"><line x1="310" y1="760" x2="310" y2="768" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="768" x2="318" y2="768" stroke="#000" stroke-width="2"/><line x1="305" y1="772" x2="315" y2="772" stroke="#000" stroke-width="2"/><line x1="308" y1="776" x2="312" y2="776" stroke="#000" stroke-width="2"/></g>
+<g transform="rotate(0 310 940)"><line x1="310" y1="940" x2="310" y2="948" stroke="#0a6b0a" stroke-width="2"/><line x1="302" y1="948" x2="318" y2="948" stroke="#000" stroke-width="2"/><line x1="305" y1="952" x2="315" y2="952" stroke="#000" stroke-width="2"/><line x1="308" y1="956" x2="312" y2="956" stroke="#000" stroke-width="2"/></g>
+<polygon points="330,1070 322,1061.0 299,1061.0 299,1079.0 322,1079.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="1074" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A5</text>
+<polygon points="330,1090 322,1081.0 299,1081.0 299,1099.0 322,1099.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="1094" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B5</text>
+<polygon points="330,1240 322,1231.0 299,1231.0 299,1249.0 322,1249.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="1244" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A6</text>
+<polygon points="330,1260 322,1251.0 299,1251.0 299,1269.0 322,1269.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="1264" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B6</text>
+<polygon points="330,1410 322,1401.0 299,1401.0 299,1419.0 322,1419.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="1414" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A7</text>
+<polygon points="330,1430 322,1421.0 299,1421.0 299,1439.0 322,1439.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="1434" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B7</text>
+<polygon points="330,1590 322,1581.0 299,1581.0 299,1599.0 322,1599.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="1594" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A8</text>
+<polygon points="330,1610 322,1601.0 299,1601.0 299,1619.0 322,1619.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="1614" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B8</text>
+<polygon points="330,1770 322,1761.0 299,1761.0 299,1779.0 322,1779.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="1774" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A9</text>
+<polygon points="330,1790 322,1781.0 299,1781.0 299,1799.0 322,1799.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="1794" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B9</text>
+<polygon points="330,190 322,181.0 299,181.0 299,199.0 322,199.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="194" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A0</text>
+<polygon points="330,1940 322,1931.0 293,1931.0 293,1949.0 322,1949.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="1944" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A10</text>
+<polygon points="330,1960 322,1951.0 293,1951.0 293,1969.0 322,1969.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="1964" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B10</text>
+<polygon points="330,210 322,201.0 299,201.0 299,219.0 322,219.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="214" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B0</text>
+<polygon points="330,2110 322,2101.0 293,2101.0 293,2119.0 322,2119.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="2114" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A11</text>
+<polygon points="330,2130 322,2121.0 293,2121.0 293,2139.0 322,2139.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="2134" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B11</text>
+<polygon points="330,2300 322,2291.0 293,2291.0 293,2309.0 322,2309.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="2304" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A12</text>
+<polygon points="330,2320 322,2311.0 293,2311.0 293,2329.0 322,2329.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="2324" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B12</text>
+<polygon points="330,2480 322,2471.0 293,2471.0 293,2489.0 322,2489.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="2484" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A13</text>
+<polygon points="330,2500 322,2491.0 293,2491.0 293,2509.0 322,2509.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="2504" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B13</text>
+<polygon points="330,2650 322,2641.0 293,2641.0 293,2659.0 322,2659.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="2654" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A14</text>
+<polygon points="330,2670 322,2661.0 293,2661.0 293,2679.0 322,2679.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="2674" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B14</text>
+<polygon points="330,2820 322,2811.0 293,2811.0 293,2829.0 322,2829.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="2824" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A15</text>
+<polygon points="330,2840 322,2831.0 293,2831.0 293,2849.0 322,2849.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="2844" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B15</text>
+<polygon points="330,3000 322,2991.0 293,2991.0 293,3009.0 322,3009.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="3004" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A16</text>
+<polygon points="330,3020 322,3011.0 293,3011.0 293,3029.0 322,3029.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="3024" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B16</text>
+<polygon points="330,3180 322,3171.0 293,3171.0 293,3189.0 322,3189.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="3184" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A17</text>
+<polygon points="330,3200 322,3191.0 293,3191.0 293,3209.0 322,3209.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="3204" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B17</text>
+<polygon points="330,3350 322,3341.0 293,3341.0 293,3359.0 322,3359.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="3354" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A18</text>
+<polygon points="330,3370 322,3361.0 293,3361.0 293,3379.0 322,3379.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="3374" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B18</text>
+<polygon points="330,3520 322,3511.0 293,3511.0 293,3529.0 322,3529.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="3524" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A19</text>
+<polygon points="330,3540 322,3531.0 293,3531.0 293,3549.0 322,3549.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="3544" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B19</text>
+<polygon points="330,3700 322,3691.0 293,3691.0 293,3709.0 322,3709.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="3704" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A20</text>
+<polygon points="330,3720 322,3711.0 293,3711.0 293,3729.0 322,3729.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="3724" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B20</text>
+<polygon points="330,3880 322,3871.0 293,3871.0 293,3889.0 322,3889.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="3884" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A21</text>
+<polygon points="330,3900 322,3891.0 293,3891.0 293,3909.0 322,3909.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="3904" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B21</text>
+<polygon points="330,4050 322,4041.0 293,4041.0 293,4059.0 322,4059.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="4054" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A22</text>
+<polygon points="330,4070 322,4061.0 293,4061.0 293,4079.0 322,4079.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="4074" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B22</text>
+<polygon points="330,4220 322,4211.0 293,4211.0 293,4229.0 322,4229.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="4224" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A23</text>
+<polygon points="330,4240 322,4231.0 293,4231.0 293,4249.0 322,4249.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="4244" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B23</text>
+<polygon points="330,4400 322,4391.0 293,4391.0 293,4409.0 322,4409.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="4404" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A24</text>
+<polygon points="330,4420 322,4411.0 293,4411.0 293,4429.0 322,4429.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="4424" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B24</text>
+<polygon points="330,4580 322,4571.0 293,4571.0 293,4589.0 322,4589.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="4584" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A25</text>
+<polygon points="330,4600 322,4591.0 293,4591.0 293,4609.0 322,4609.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="4604" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B25</text>
+<polygon points="330,4750 322,4741.0 293,4741.0 293,4759.0 322,4759.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="4754" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A26</text>
+<polygon points="330,4770 322,4761.0 293,4761.0 293,4779.0 322,4779.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="4774" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B26</text>
+<polygon points="330,4920 322,4911.0 293,4911.0 293,4929.0 322,4929.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="4924" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A27</text>
+<polygon points="330,4940 322,4931.0 293,4931.0 293,4949.0 322,4949.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="4944" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B27</text>
+<polygon points="330,5110 322,5101.0 293,5101.0 293,5119.0 322,5119.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="5114" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A28</text>
+<polygon points="330,5130 322,5121.0 293,5121.0 293,5139.0 322,5139.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="5134" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B28</text>
+<polygon points="330,5290 322,5281.0 293,5281.0 293,5299.0 322,5299.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="5294" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A29</text>
+<polygon points="330,5310 322,5301.0 293,5301.0 293,5319.0 322,5319.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="5314" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B29</text>
+<polygon points="330,540 322,531.0 299,531.0 299,549.0 322,549.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="544" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A2</text>
+<polygon points="330,5460 322,5451.0 293,5451.0 293,5469.0 322,5469.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="5464" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A30</text>
+<polygon points="330,5480 322,5471.0 293,5471.0 293,5489.0 322,5489.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="5484" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B30</text>
+<polygon points="330,560 322,551.0 299,551.0 299,569.0 322,569.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="564" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B2</text>
+<polygon points="330,5640 322,5631.0 293,5631.0 293,5649.0 322,5649.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="5644" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A31</text>
+<polygon points="330,5660 322,5651.0 293,5651.0 293,5669.0 322,5669.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="307.5" y="5664" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B31</text>
+<polygon points="330,710 322,701.0 299,701.0 299,719.0 322,719.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="714" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A3</text>
+<polygon points="330,730 322,721.0 299,721.0 299,739.0 322,739.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="734" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B3</text>
+<polygon points="330,890 322,881.0 299,881.0 299,899.0 322,899.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="894" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">A4</text>
+<polygon points="330,910 322,901.0 299,901.0 299,919.0 322,919.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="310.5" y="914" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B4</text>
+<polygon points="480,7050 474,7040.0 382,7040.0 382,7060.0 474,7060.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="428.0" y="7054" font-size="9" fill="#555" text-anchor="middle">00000000</text>
+<text x="378" y="7055" font-size="13" fill="#1a3fd6" text-anchor="end" font-weight="bold">INPUT_B</text>
+<line x1="480" y1="7050" x2="490" y2="7040" stroke="#111" stroke-width="4"/><line x1="490" y1="6110" x2="490" y2="7040" stroke="#111" stroke-width="5"/>
+<line x1="490" y1="7040" x2="500" y2="7040" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="7010" x2="500" y2="7010" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6980" x2="500" y2="6980" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6950" x2="500" y2="6950" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6920" x2="500" y2="6920" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6890" x2="500" y2="6890" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6860" x2="500" y2="6860" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6830" x2="500" y2="6830" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6800" x2="500" y2="6800" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6770" x2="500" y2="6770" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6740" x2="500" y2="6740" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6710" x2="500" y2="6710" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6680" x2="500" y2="6680" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6650" x2="500" y2="6650" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6620" x2="500" y2="6620" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6590" x2="500" y2="6590" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6560" x2="500" y2="6560" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6530" x2="500" y2="6530" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6500" x2="500" y2="6500" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6470" x2="500" y2="6470" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6440" x2="500" y2="6440" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6410" x2="500" y2="6410" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6380" x2="500" y2="6380" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6350" x2="500" y2="6350" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6320" x2="500" y2="6320" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6290" x2="500" y2="6290" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6260" x2="500" y2="6260" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6230" x2="500" y2="6230" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6200" x2="500" y2="6200" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6170" x2="500" y2="6170" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6140" x2="500" y2="6140" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="490" y1="6110" x2="500" y2="6110" stroke="#0a6b0a" stroke-width="2.4"/>
+<polygon points="500,6030 506,6020.0 528,6020.0 528,6040.0 506,6040.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="517.0" y="6034" font-size="9" fill="#555" text-anchor="middle">0</text>
+<text x="532" y="6035" font-size="13" fill="#1a3fd6" text-anchor="start" font-weight="bold">NEGATIVE_FLAG</text>
+<polygon points="500,6110 508,6101.0 531,6101.0 531,6119.0 508,6119.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="519.5" y="6114" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B0</text>
+<polygon points="500,6140 508,6131.0 531,6131.0 531,6149.0 508,6149.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="519.5" y="6144" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B1</text>
+<polygon points="500,6170 508,6161.0 531,6161.0 531,6179.0 508,6179.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="519.5" y="6174" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B2</text>
+<polygon points="500,6200 508,6191.0 531,6191.0 531,6209.0 508,6209.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="519.5" y="6204" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B3</text>
+<polygon points="500,6230 508,6221.0 531,6221.0 531,6239.0 508,6239.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="519.5" y="6234" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B4</text>
+<polygon points="500,6260 508,6251.0 531,6251.0 531,6269.0 508,6269.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="519.5" y="6264" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B5</text>
+<polygon points="500,6290 508,6281.0 531,6281.0 531,6299.0 508,6299.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="519.5" y="6294" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B6</text>
+<polygon points="500,6320 508,6311.0 531,6311.0 531,6329.0 508,6329.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="519.5" y="6324" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B7</text>
+<polygon points="500,6350 508,6341.0 531,6341.0 531,6359.0 508,6359.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="519.5" y="6354" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B8</text>
+<polygon points="500,6380 508,6371.0 531,6371.0 531,6389.0 508,6389.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="519.5" y="6384" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B9</text>
+<polygon points="500,6410 508,6401.0 537,6401.0 537,6419.0 508,6419.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6414" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B10</text>
+<polygon points="500,6440 508,6431.0 537,6431.0 537,6449.0 508,6449.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6444" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B11</text>
+<polygon points="500,6470 508,6461.0 537,6461.0 537,6479.0 508,6479.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6474" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B12</text>
+<polygon points="500,6500 508,6491.0 537,6491.0 537,6509.0 508,6509.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6504" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B13</text>
+<polygon points="500,6530 508,6521.0 537,6521.0 537,6539.0 508,6539.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6534" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B14</text>
+<polygon points="500,6560 508,6551.0 537,6551.0 537,6569.0 508,6569.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6564" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B15</text>
+<polygon points="500,6590 508,6581.0 537,6581.0 537,6599.0 508,6599.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6594" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B16</text>
+<polygon points="500,6620 508,6611.0 537,6611.0 537,6629.0 508,6629.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6624" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B17</text>
+<polygon points="500,6650 508,6641.0 537,6641.0 537,6659.0 508,6659.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6654" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B18</text>
+<polygon points="500,6680 508,6671.0 537,6671.0 537,6689.0 508,6689.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6684" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B19</text>
+<polygon points="500,6710 508,6701.0 537,6701.0 537,6719.0 508,6719.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6714" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B20</text>
+<polygon points="500,6740 508,6731.0 537,6731.0 537,6749.0 508,6749.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6744" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B21</text>
+<polygon points="500,6770 508,6761.0 537,6761.0 537,6779.0 508,6779.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6774" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B22</text>
+<polygon points="500,6800 508,6791.0 537,6791.0 537,6809.0 508,6809.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6804" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B23</text>
+<polygon points="500,6830 508,6821.0 537,6821.0 537,6839.0 508,6839.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6834" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B24</text>
+<polygon points="500,6860 508,6851.0 537,6851.0 537,6869.0 508,6869.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6864" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B25</text>
+<polygon points="500,6890 508,6881.0 537,6881.0 537,6899.0 508,6899.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6894" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B26</text>
+<polygon points="500,6920 508,6911.0 537,6911.0 537,6929.0 508,6929.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6924" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B27</text>
+<polygon points="500,6950 508,6941.0 537,6941.0 537,6959.0 508,6959.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6954" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B28</text>
+<polygon points="500,6980 508,6971.0 537,6971.0 537,6989.0 508,6989.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="6984" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B29</text>
+<polygon points="500,7010 508,7001.0 537,7001.0 537,7019.0 508,7019.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="7014" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B30</text>
+<polygon points="500,7040 508,7031.0 537,7031.0 537,7049.0 508,7049.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="522.5" y="7044" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">B31</text>
+<polygon points="610,110 618,101.0 641,101.0 641,119.0 618,119.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="629.5" y="114" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R0</text>
+<polygon points="630,290 638,281.0 661,281.0 661,299.0 638,299.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="649.5" y="294" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R1</text>
+<polygon points="640,460 648,451.0 671,451.0 671,469.0 648,469.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="659.5" y="464" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R2</text>
+<polygon points="640,5580 646,5570.0 668,5570.0 668,5590.0 646,5590.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="657.0" y="5584" font-size="9" fill="#555" text-anchor="middle">0</text>
+<text x="672" y="5585" font-size="13" fill="#1a3fd6" text-anchor="start" font-weight="bold">Carry_Out</text>
+<polygon points="650,630 658,621.0 681,621.0 681,639.0 658,639.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="669.5" y="634" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R3</text>
+<polygon points="650,810 658,801.0 681,801.0 681,819.0 658,819.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="669.5" y="814" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R4</text>
+<polygon points="660,1160 668,1151.0 691,1151.0 691,1169.0 668,1169.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="679.5" y="1164" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R6</text>
+<polygon points="660,990 668,981.0 691,981.0 691,999.0 668,999.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="679.5" y="994" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R5</text>
+<polygon points="670,4320 678,4311.0 707,4311.0 707,4329.0 678,4329.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="692.5" y="4324" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R24</text>
+<polygon points="670,4500 678,4491.0 707,4491.0 707,4509.0 678,4509.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="692.5" y="4504" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R25</text>
+<polygon points="670,4670 678,4661.0 707,4661.0 707,4679.0 678,4679.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="692.5" y="4674" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R26</text>
+<polygon points="680,1330 688,1321.0 711,1321.0 711,1339.0 688,1339.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="699.5" y="1334" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R7</text>
+<polygon points="680,1690 688,1681.0 711,1681.0 711,1699.0 688,1699.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="699.5" y="1694" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R9</text>
+<polygon points="680,2570 688,2561.0 717,2561.0 717,2579.0 688,2579.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="702.5" y="2574" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R14</text>
+<polygon points="680,4840 688,4831.0 717,4831.0 717,4849.0 688,4849.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="702.5" y="4844" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R27</text>
+<polygon points="690,1510 698,1501.0 721,1501.0 721,1519.0 698,1519.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="709.5" y="1514" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R8</text>
+<polygon points="690,1860 698,1851.0 727,1851.0 727,1869.0 698,1869.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="712.5" y="1864" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R10</text>
+<polygon points="690,2030 698,2021.0 727,2021.0 727,2039.0 698,2039.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="712.5" y="2034" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R11</text>
+<polygon points="690,2220 698,2211.0 727,2211.0 727,2229.0 698,2229.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="712.5" y="2224" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R12</text>
+<polygon points="690,2400 698,2391.0 727,2391.0 727,2409.0 698,2409.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="712.5" y="2404" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R13</text>
+<polygon points="700,2740 708,2731.0 737,2731.0 737,2749.0 708,2749.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="722.5" y="2744" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R15</text>
+<polygon points="700,2920 708,2911.0 737,2911.0 737,2929.0 708,2929.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="722.5" y="2924" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R16</text>
+<polygon points="700,3620 708,3611.0 737,3611.0 737,3629.0 708,3629.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="722.5" y="3624" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R20</text>
+<polygon points="700,3800 708,3791.0 737,3791.0 737,3809.0 708,3809.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="722.5" y="3804" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R21</text>
+<polygon points="700,3970 708,3961.0 737,3961.0 737,3979.0 708,3979.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="722.5" y="3974" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R22</text>
+<polygon points="700,4140 708,4131.0 737,4131.0 737,4149.0 708,4149.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="722.5" y="4144" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R23</text>
+<polygon points="700,5210 708,5201.0 737,5201.0 737,5219.0 708,5219.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="722.5" y="5214" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R29</text>
+<polygon points="710,3100 718,3091.0 747,3091.0 747,3109.0 718,3109.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="732.5" y="3104" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R17</text>
+<polygon points="710,3270 718,3261.0 747,3261.0 747,3279.0 718,3279.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="732.5" y="3274" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R18</text>
+<polygon points="710,5020 718,5011.0 747,5011.0 747,5029.0 718,5029.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="732.5" y="5024" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R28</text>
+<polygon points="710,7050 704,7040.0 612,7040.0 612,7060.0 704,7060.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="658.0" y="7054" font-size="9" fill="#555" text-anchor="middle">00000000</text>
+<text x="608" y="7055" font-size="13" fill="#1a3fd6" text-anchor="end" font-weight="bold">OUTPUT_R</text>
+<line x1="710" y1="7050" x2="720" y2="7040" stroke="#111" stroke-width="4"/><line x1="720" y1="6110" x2="720" y2="7040" stroke="#111" stroke-width="5"/>
+<line x1="720" y1="7040" x2="730" y2="7040" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="7010" x2="730" y2="7010" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6980" x2="730" y2="6980" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6950" x2="730" y2="6950" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6920" x2="730" y2="6920" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6890" x2="730" y2="6890" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6860" x2="730" y2="6860" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6830" x2="730" y2="6830" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6800" x2="730" y2="6800" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6770" x2="730" y2="6770" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6740" x2="730" y2="6740" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6710" x2="730" y2="6710" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6680" x2="730" y2="6680" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6650" x2="730" y2="6650" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6620" x2="730" y2="6620" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6590" x2="730" y2="6590" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6560" x2="730" y2="6560" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6530" x2="730" y2="6530" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6500" x2="730" y2="6500" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6470" x2="730" y2="6470" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6440" x2="730" y2="6440" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6410" x2="730" y2="6410" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6380" x2="730" y2="6380" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6350" x2="730" y2="6350" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6320" x2="730" y2="6320" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6290" x2="730" y2="6290" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6260" x2="730" y2="6260" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6230" x2="730" y2="6230" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6200" x2="730" y2="6200" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6170" x2="730" y2="6170" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6140" x2="730" y2="6140" stroke="#0a6b0a" stroke-width="2.4"/>
+<line x1="720" y1="6110" x2="730" y2="6110" stroke="#0a6b0a" stroke-width="2.4"/>
+<polygon points="720,3440 728,3431.0 757,3431.0 757,3449.0 728,3449.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="742.5" y="3444" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R19</text>
+<polygon points="720,5380 728,5371.0 757,5371.0 757,5389.0 728,5389.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="742.5" y="5384" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R30</text>
+<polygon points="720,5560 728,5551.0 757,5551.0 757,5569.0 728,5569.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="742.5" y="5564" font-size="10" fill="#000" text-anchor="middle" font-weight="bold">R31</text>
+<polygon points="730,5630 736,5620.0 758,5620.0 758,5640.0 736,5640.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="747.0" y="5634" font-size="9" fill="#555" text-anchor="middle">0</text>
+<text x="762" y="5635" font-size="13" fill="#1a3fd6" text-anchor="start" font-weight="bold">Overflow</text>
+<polygon points="900,7700 906,7690.0 928,7690.0 928,7710.0 906,7710.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="917.0" y="7704" font-size="9" fill="#555" text-anchor="middle">0</text>
+<text x="932" y="7705" font-size="13" fill="#1a3fd6" text-anchor="start" font-weight="bold">ZERO_FLAG</text>
+<g transform="rotate(90 310 6030)"><path d="M260,6005.0 L285.0,6005.0 A25.0,25.0 0 0 1 285.0,6055.0 L260,6055.0 Z" fill="#fff" stroke="#000" stroke-width="2.2"/></g>
+<g transform="rotate(90 900 7670)"><path d="M840,7645.0 Q870.0,7645.0 890,7670 Q870.0,7695.0 840,7695.0 Q855.0,7670 840,7645.0 Z" fill="#fff" stroke="#000" stroke-width="2.2"/><circle cx="895" cy="7670" r="5" fill="#fff" stroke="#000" stroke-width="2"/><line x1="840" y1="7510" x2="840" y2="7830" stroke="#000" stroke-width="2"/></g>
+<rect x="340" y="100" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="240" width="200" height="22" fill="#000"/>
+<text x="440.0" y="256" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="114" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="134" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="154" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="174" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="194" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="214" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="234" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="114" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="134" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="1150" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="1290" width="200" height="22" fill="#000"/>
+<text x="440.0" y="1306" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="1164" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="1184" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="1204" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="1224" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="1244" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="1264" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="1284" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="1164" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="1184" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="1320" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="1460" width="200" height="22" fill="#000"/>
+<text x="440.0" y="1476" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="1334" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="1354" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="1374" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="1394" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="1414" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="1434" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="1454" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="1334" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="1354" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="1500" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="1640" width="200" height="22" fill="#000"/>
+<text x="440.0" y="1656" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="1514" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="1534" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="1554" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="1574" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="1594" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="1614" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="1634" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="1514" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="1534" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="1680" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="1820" width="200" height="22" fill="#000"/>
+<text x="440.0" y="1836" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="1694" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="1714" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="1734" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="1754" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="1774" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="1794" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="1814" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="1694" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="1714" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="1850" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="1990" width="200" height="22" fill="#000"/>
+<text x="440.0" y="2006" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="1864" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="1884" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="1904" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="1924" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="1944" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="1964" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="1984" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="1864" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="1884" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="2020" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="2160" width="200" height="22" fill="#000"/>
+<text x="440.0" y="2176" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="2034" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="2054" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="2074" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="2094" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="2114" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="2134" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="2154" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="2034" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="2054" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="2210" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="2350" width="200" height="22" fill="#000"/>
+<text x="440.0" y="2366" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="2224" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="2244" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="2264" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="2284" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="2304" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="2324" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="2344" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="2224" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="2244" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="2390" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="2530" width="200" height="22" fill="#000"/>
+<text x="440.0" y="2546" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="2404" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="2424" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="2444" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="2464" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="2484" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="2504" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="2524" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="2404" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="2424" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="2560" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="2700" width="200" height="22" fill="#000"/>
+<text x="440.0" y="2716" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="2574" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="2594" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="2614" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="2634" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="2654" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="2674" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="2694" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="2574" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="2594" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="2730" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="2870" width="200" height="22" fill="#000"/>
+<text x="440.0" y="2886" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="2744" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="2764" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="2784" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="2804" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="2824" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="2844" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="2864" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="2744" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="2764" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="280" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="420" width="200" height="22" fill="#000"/>
+<text x="440.0" y="436" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="294" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="314" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="334" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="354" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="374" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="394" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="414" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="294" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="314" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="2910" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="3050" width="200" height="22" fill="#000"/>
+<text x="440.0" y="3066" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="2924" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="2944" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="2964" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="2984" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="3004" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="3024" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="3044" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="2924" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="2944" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="3090" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="3230" width="200" height="22" fill="#000"/>
+<text x="440.0" y="3246" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="3104" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="3124" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="3144" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="3164" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="3184" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="3204" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="3224" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="3104" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="3124" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="3260" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="3400" width="200" height="22" fill="#000"/>
+<text x="440.0" y="3416" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="3274" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="3294" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="3314" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="3334" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="3354" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="3374" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="3394" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="3274" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="3294" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="3430" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="3570" width="200" height="22" fill="#000"/>
+<text x="440.0" y="3586" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="3444" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="3464" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="3484" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="3504" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="3524" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="3544" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="3564" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="3444" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="3464" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="3610" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="3750" width="200" height="22" fill="#000"/>
+<text x="440.0" y="3766" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="3624" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="3644" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="3664" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="3684" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="3704" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="3724" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="3744" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="3624" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="3644" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="3790" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="3930" width="200" height="22" fill="#000"/>
+<text x="440.0" y="3946" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="3804" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="3824" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="3844" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="3864" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="3884" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="3904" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="3924" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="3804" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="3824" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="3960" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="4100" width="200" height="22" fill="#000"/>
+<text x="440.0" y="4116" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="3974" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="3994" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="4014" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="4034" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="4054" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="4074" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="4094" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="3974" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="3994" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="4130" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="4270" width="200" height="22" fill="#000"/>
+<text x="440.0" y="4286" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="4144" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="4164" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="4184" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="4204" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="4224" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="4244" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="4264" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="4144" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="4164" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="4310" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="4450" width="200" height="22" fill="#000"/>
+<text x="440.0" y="4466" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="4324" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="4344" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="4364" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="4384" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="4404" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="4424" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="4444" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="4324" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="4344" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="4490" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="4630" width="200" height="22" fill="#000"/>
+<text x="440.0" y="4646" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="4504" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="4524" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="4544" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="4564" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="4584" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="4604" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="4624" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="4504" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="4524" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="450" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="590" width="200" height="22" fill="#000"/>
+<text x="440.0" y="606" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="464" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="484" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="504" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="524" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="544" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="564" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="584" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="464" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="484" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="4660" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="4800" width="200" height="22" fill="#000"/>
+<text x="440.0" y="4816" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="4674" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="4694" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="4714" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="4734" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="4754" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="4774" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="4794" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="4674" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="4694" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="4830" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="4970" width="200" height="22" fill="#000"/>
+<text x="440.0" y="4986" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="4844" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="4864" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="4884" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="4904" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="4924" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="4944" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="4964" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="4844" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="4864" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="5020" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="5160" width="200" height="22" fill="#000"/>
+<text x="440.0" y="5176" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="5034" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="5054" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="5074" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="5094" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="5114" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="5134" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="5154" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="5034" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="5054" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="5200" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="5340" width="200" height="22" fill="#000"/>
+<text x="440.0" y="5356" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="5214" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="5234" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="5254" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="5274" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="5294" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="5314" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="5334" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="5214" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="5234" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="5370" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="5510" width="200" height="22" fill="#000"/>
+<text x="440.0" y="5526" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="5384" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="5404" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="5424" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="5444" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="5464" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="5484" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="5504" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="5384" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="5404" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="5550" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="5690" width="200" height="22" fill="#000"/>
+<text x="440.0" y="5706" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit_MSB</text>
+<text x="345" y="5564" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="5584" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="5604" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="5624" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="5644" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="5664" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="5684" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="5564" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="5584" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<text x="535" y="5604" font-size="11" fill="#000" text-anchor="end">Set</text>
+<text x="535" y="5624" font-size="11" fill="#000" text-anchor="end">Overflow</text>
+<rect x="340" y="620" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="760" width="200" height="22" fill="#000"/>
+<text x="440.0" y="776" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="634" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="654" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="674" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="694" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="714" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="734" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="754" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="634" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="654" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="800" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="940" width="200" height="22" fill="#000"/>
+<text x="440.0" y="956" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="814" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="834" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="854" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="874" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="894" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="914" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="934" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="814" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="834" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+<rect x="340" y="980" width="200" height="162" fill="#fff" stroke="#000" stroke-width="2"/><rect x="340" y="1120" width="200" height="22" fill="#000"/>
+<text x="440.0" y="1136" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">ALU_1bit</text>
+<text x="345" y="994" font-size="11" fill="#000" text-anchor="start">BInvert</text>
+<text x="345" y="1014" font-size="11" fill="#000" text-anchor="start">Operation</text>
+<text x="345" y="1034" font-size="11" fill="#000" text-anchor="start">AInvert</text>
+<text x="345" y="1054" font-size="11" fill="#000" text-anchor="start">Carry_In</text>
+<text x="345" y="1074" font-size="11" fill="#000" text-anchor="start">A</text>
+<text x="345" y="1094" font-size="11" fill="#000" text-anchor="start">B</text>
+<text x="345" y="1114" font-size="11" fill="#000" text-anchor="start">Less</text>
+<text x="535" y="994" font-size="11" fill="#000" text-anchor="end">Result</text>
+<text x="535" y="1014" font-size="11" fill="#000" text-anchor="end">Carry_Out</text>
+</svg>

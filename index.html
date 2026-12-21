@@ -92,6 +92,7 @@ table.pins{border-collapse:collapse;width:100%;font-size:14px}table.pins th,tabl
 pre.code{background:#0b0f0e;color:#bfe3c9;font:13px/1.5 "IBM Plex Mono",monospace;padding:12px;border-radius:4px;overflow-x:auto;white-space:pre}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 .ph{padding:0;border:1px solid #0002;border-radius:4px;background:#fff;cursor:zoom-in;text-align:left;color:var(--ink);overflow:hidden}.ph img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.ph span{display:block;font-size:13px;padding:5px 7px;line-height:1.3}
+figure.zoomfig{margin:0;display:grid;gap:8px}figure.zoomfig figcaption{font-size:14px;color:var(--mute)}figure.zoomfig img{display:block;width:100%;height:auto;background:#fff;border:1px solid #0002;border-radius:4px;cursor:zoom-in}figure.zoomfig.z{overflow:auto}figure.zoomfig.z img{width:auto;max-width:none;cursor:zoom-out}
 figure.big{margin:0;display:grid;gap:8px}figure.big img{width:100%;height:auto;max-height:440px;object-fit:contain;background:#111;border-radius:4px}figure.big figcaption{font-size:14px;color:var(--mute)}
 .meter{height:8px;border-radius:4px;background:#0002;overflow:hidden}.meter i{display:block;height:100%;background:var(--bar)}
 .proj{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px}
@@ -300,6 +301,18 @@ while (1) {
 24: j    0                 # loop
 28: add  $t2, $t0, $t1     # $t2 = $t0 + $t1
 32: sw   $t2, 2($zero)     # mem[2] = sum`,
+  circuits:[
+   ['img/cpu/main.png','main: the whole CPU wired together (PC_PATH, instruction ROM, MainControl, register file, ALU, data RAM)'],
+   ['img/cpu/pc-path.png','PC_PATH: program counter, PC + 4 and branch adders, jump address and next-PC muxes'],
+   ['img/cpu/main-control.svg','MainControl: decodes the opcode into every control line (full view, drawn from my .circ file)'],
+   ['img/cpu/alu-control.png','ALUControl: ALUOp + funct pick the ALU operation'],
+   ['img/cpu/register-group.svg','Register_Group: 32 registers, a 5-to-32 write decoder and two 32-way read muxes (full view, drawn from my .circ file)'],
+   ['img/cpu/register.svg','REGISTER_FLIPFLOP: one 32-bit register built from 32 D flip-flops with a load mux (full view, drawn from my .circ file)'],
+   ['img/cpu/alu-32bit.svg','ALU_32bit: 31 one-bit slices, the MSB slice, the negative flag and the 32-input NOR zero flag (full view, drawn from my .circ file)'],
+   ['img/cpu/alu-1bit.png','ALU_1bit: one slice with AInvert, BInvert, AND, OR, adder and Less'],
+   ['img/cpu/alu-1bit-msb.png','ALU_1bit_MSB: the top slice, with Set and overflow detection'],
+   ['img/cpu/overflow.png','Overflow_Detection: catches signed overflow from the sign bits'],
+   ['img/cpu/alu-test.png','ALU_TEST: the test bench I used to check the 32-bit ALU']],
   photos:[['img/cpu-datapath.svg','Datapath diagram, redrawn from my Logisim circuit (click to enlarge)']],
   tags:['Logisim-evolution','MIPS','32-bit ALU','Computer architecture','Datapath','Control unit'],comments:[]},
  {id:'adc',title:'ADC & DAC Design',type:'analog',date:'Mixed-signal',status:'Done',color:'#142430',accent:'#5fd0ee',
@@ -902,6 +915,7 @@ function projectHtml(p){
  ${p.parts?`<h2>${esc(p.partsTitle||'Parts')}</h2><ul class="parts">${p.parts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
  ${p.pins?`<h2>Pin map</h2><div class="scroll"><table class="pins"><tr><th>Component</th><th>Pin</th><th>Why this pin</th></tr>${p.pins.map(r=>`<tr>${r.map((c,i)=>i===1?`<td><code>${esc(c)}</code></td>`:`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`:''}
  ${p.code?`<h2>${esc(p.codeTitle||'The tracking loop')}</h2><pre class="code">${esc(p.code)}</pre>`:''}
+ ${p.circuits?`<h2>Circuit diagrams</h2><p class="mute">Every circuit in my Logisim project. Click one to open it, then click the picture to zoom in.</p><div class="gal">${p.circuits.map(([src,cap],i)=>`<button class="ph" data-circ="${esc(p.id)}:${i}"><img src="${esc(src)}" alt="${esc(cap)}" loading="lazy" style="object-position:top;background:#fff"><span>${esc(cap.split(':')[0])}</span></button>`).join('')}</div>`:''}
  ${p.photos?`<h2>Photos</h2><div class="gal">${p.photos.map(([src,cap],i)=>`<button class="ph" data-photo="${esc(p.id)}:${i}"><img src="${esc(src)}" alt="${esc(cap)}" loading="lazy"><span>${esc(cap)}</span></button>`).join('')}</div>`:''}
  <h2>Comments (${p.comments.length})</h2>
  <form class="stack" data-comment="${esc(p.id)}"><textarea rows="2" maxlength="300" placeholder="Leave a comment" aria-label="Your comment"></textarea><div><button class="chip" style="background:var(--bar);color:#fff">Post comment</button></div></form>
@@ -1037,6 +1051,7 @@ os.addEventListener('click',e=>{
  else if(d.open){openProject(d.open)}
  else if(d.lab){const l=LABS.find(x=>x.id===d.lab);if(l)openWin('lab-'+l.id,l.title,'doc',`<div class="paper cv"><h1>${esc(l.title)}</h1><p class="mute">${esc(l.course)} · ${esc(l.date)}</p><p><b>${esc(l.summary)}</b></p>${(l.sections||[]).map(([h,t])=>`<h2>${esc(h)}</h2><p>${esc(t)}</p>`).join('')}</div>`,680,560)}
  else if(d.gphoto){const g=GAMES[+d.gphoto];if(g&&g.photo)openWin('gp-'+d.gphoto,g.name+' screenshot','doc',`<figure class="big"><img src="${esc(g.photo)}" alt="${esc(g.name)} rank screenshot"><figcaption>${esc(g.name)}: ${esc(g.rank)}</figcaption></figure>`,900,600)}
+ else if(d.circ){const [pid,i]=d.circ.split(':'),pr=PROJECTS.find(x=>x.id===pid),ph=pr&&pr.circuits[+i];if(ph)openWin('ci-'+d.circ.replace(':','-'),ph[1].split(':')[0],'doc',`<figure class="zoomfig"><figcaption>${esc(ph[1])}</figcaption><img src="${esc(ph[0])}" alt="${esc(ph[1])}" title="Click to zoom"></figure>`,1000,700)}
  else if(d.photo){const [pid,i]=d.photo.split(':'),pr=PROJECTS.find(x=>x.id===pid),ph=pr&&pr.photos[+i];if(ph)openWin('ph-'+d.photo.replace(':','-'),ph[1],'doc',`<figure class="big"><img src="${esc(ph[0])}" alt="${esc(ph[1])}"><figcaption>${esc(ph[1])}</figcaption></figure>`,720,560)}
  else if(d.filter){filt=d.filter;tick();refresh('projects')}
  else if(d.task){const w=WIN[d.task];if(w.el.classList.contains('on')&&!w.el.classList.contains('min'))w.el.classList.add('min');else{w.el.classList.remove('min');focusWin(d.task)}drawTasks()}
@@ -1062,6 +1077,7 @@ os.addEventListener('submit',e=>{e.preventDefault();const f=e.target;
  if(f.dataset.comment){const m=f.querySelector('textarea').value.trim(),p=PROJECTS.find(x=>x.id===f.dataset.comment);if(m&&p){p.comments.unshift(['you',m]);refresh('p-'+p.id)}}
  if(f.id==='tform'){const i=$('#tin'),cmd=i.value;i.value='';if(cmd.trim()){thist.push(cmd);thi=thist.length}const out=run(cmd);const o=$('#tout');if(out!==null){o.textContent+='> '+cmd+'\n'+(out?out+'\n':'')}const t=$('#term');t.parentElement.scrollTop=t.scrollHeight}
 });
+os.addEventListener('click',e=>{const z=e.target.closest('figure.zoomfig img');if(z)z.parentNode.classList.toggle('z')});
 os.addEventListener('click',e=>{if(e.target.closest('#term')&&!e.target.closest('input'))$('#tin').focus()});
 addEventListener('hashchange',()=>{const h=location.hash.slice(1),p=PROJECTS.find(x=>'p-'+x.id===h);if(p&&osState==='desk')openProject(p.id)});
 // the little yellow window light on the wallpaper: dim, and it flickers off now and then
