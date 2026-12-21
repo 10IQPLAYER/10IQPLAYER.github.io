@@ -280,7 +280,7 @@ while (1) {
 }`,
   photos:[['img/solar-final.jpg','The finished tracker on the EduBoard, with the LCD showing voltages and angle'],['img/solar-print.jpg','3D-printed turntable and panel mount'],['img/solar-build.jpg','Panel, turntable and the LaunchPad'],['img/solar-cad.jpg','CAD: base, turntable and panel mount'],['img/solar-sketch.jpg','The first sketch'],['img/solar-circuit.jpg','Circuit layout'],['img/solar-wiring.jpg','Hand-drawn wiring plan']],
   tags:['Embedded C','TM4C123','ARM Cortex-M4F','ADC','PWM','Photoresistors','Servo','3D printing'],comments:[]},
- {id:'cpu',title:'Single-Cycle CPU',type:'digital',date:'Lab 9 · Logisim-evolution',status:'Done',color:'#101c18',accent:'#9fe3b4',
+ {id:'cpu',title:'Single-Cycle CPU',type:'digital',date:'Lab 9 · Logisim-evolution',status:'Done',color:'#101c18',accent:'#9fe3b4',img:'img/cpu-datapath.svg',
   short:'A 32-bit MIPS-style single-cycle processor I built from logic gates up in Logisim-evolution, from the ALU to the control unit.',
   long:'I designed and wired a complete 32-bit single-cycle CPU in Logisim-evolution. Every instruction is fetched, decoded and executed in one clock cycle. There is no prebuilt processor in it: the ALU starts as a one-bit slice made of gates, the registers are built from D flip-flops, and everything is wired together into a datapath and a control unit.',
   sections:[
@@ -300,6 +300,7 @@ while (1) {
 24: j    0                 # loop
 28: add  $t2, $t0, $t1     # $t2 = $t0 + $t1
 32: sw   $t2, 2($zero)     # mem[2] = sum`,
+  photos:[['img/cpu-datapath.svg','Datapath diagram, redrawn from my Logisim circuit (click to enlarge)']],
   tags:['Logisim-evolution','MIPS','32-bit ALU','Computer architecture','Datapath','Control unit'],comments:[]},
  {id:'adc',title:'ADC & DAC Design',type:'analog',date:'Mixed-signal',status:'Done',color:'#142430',accent:'#5fd0ee',
   short:'4- and 8-bit R-2R ladder DACs and successive-approximation ADCs, designed and simulated.',

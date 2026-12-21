@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="#9fe3b4"/></marker>
+<pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#ffffff08"/></pattern>
+<style>text{font-family:"IBM Plex Mono",Consolas,monospace}.t{fill:#d8efe0;font-size:20px;font-weight:bold}.s{fill:#d8efe0;font-size:16px}.p{fill:#6f9a80;font-size:14px}.b{fill:#9fe3b4;font-size:13px}.m{fill:#6f9a80;font-size:14px}.c{fill:#f2b233;font-size:14px}.cs{fill:#f2b233;font-size:13px}.f{fill:#6f9a80;font-size:14px;letter-spacing:1px}</style></defs>
+<rect width="1200" height="900" fill="#101c18"/><rect width="1200" height="900" fill="url(#g)"/>
+<path d="M140,530 L140,175 L180,175" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="158" y="232" class="t" text-anchor="middle">4</text>
+<path d="M165,215 L180,215" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M230,195 L300,195 L300,120 L790,120 L790,170 L820,170" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<circle cx="300" cy="195" r="5" fill="#9fe3b4"/>
+<path d="M300,195 L300,195" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round"/>
+<path d="M790,120 L910,120 L910,165 L930,165" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<circle cx="790" cy="120" r="5" fill="#9fe3b4"/>
+<path d="M120,530 L170,530" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<circle cx="140" cy="530" r="5" fill="#9fe3b4"/>
+<path d="M310,540 L345,540" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round"/>
+<path d="M345,60 L345,800" fill="none" stroke="#9fe3b4" stroke-width="5" stroke-linejoin="round"/>
+<path d="M345,60 L700,60" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="352" y="52" class="b" text-anchor="start">[25-0]</text>
+<path d="M770,60 L1040,60" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="905" y="52" class="b" text-anchor="middle">jump address</text>
+<path d="M345,235 L430,235" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="352" y="227" class="b" text-anchor="start">[31-26]</text>
+<path d="M345,465 L450,465" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="352" y="457" class="b" text-anchor="start">[25-21]</text>
+<path d="M345,520 L450,520" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="352" y="512" class="b" text-anchor="start">[20-16]</text>
+<path d="M385,520 L385,590 L412,590" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<circle cx="385" cy="520" r="5" fill="#9fe3b4"/>
+<path d="M345,625 L412,625" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="350" y="617" class="b" text-anchor="start">[15-11]</text>
+<path d="M436,607 L450,607" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M345,755 L470,755" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="352" y="747" class="b" text-anchor="start">[15-0]</text>
+<path d="M345,800 L780,800 L780,770" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="352" y="792" class="b" text-anchor="start">[5-0] funct</text>
+<path d="M560,755 L670,755 L670,640 L680,640" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<circle cx="660" cy="755" r="5" fill="#9fe3b4"/>
+<path d="M660,755 L660,220 L690,220" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M750,220 L820,220" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M870,195 L900,195 L900,210 L930,210" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M954,190 L1040,190" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1064,125 L1150,125 L1150,860 L30,860 L30,530 L60,530" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M640,470 L740,470" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M640,590 L680,590" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M650,590 L650,692 L870,692 L870,640 L890,640" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<circle cx="650" cy="590" r="5" fill="#9fe3b4"/>
+<path d="M704,615 L740,615" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M780,712 L780,664" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M820,540 L890,540" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M860,540 L860,393 L1060,393 L1060,560 L1080,560" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<circle cx="860" cy="540" r="5" fill="#9fe3b4"/>
+<path d="M820,495 L845,495" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round"/>
+<text x="850" y="500" class="m" text-anchor="start">Zero</text>
+<path d="M1030,610 L1080,610" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1104,585 L1125,585 L1125,835 L430,835 L430,650 L450,650" fill="none" stroke="#9fe3b4" stroke-width="3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="60" y="480" width="60" height="100" rx="6" fill="#16271f" stroke="#9fe3b4" stroke-width="3"/>
+<text x="90.0" y="536.0" text-anchor="middle" class="t">PC</text>
+<rect x="170" y="430" width="140" height="220" rx="6" fill="#16271f" stroke="#9fe3b4" stroke-width="3"/>
+<text x="240.0" y="532.0" text-anchor="middle" class="t">Instruction</text>
+<text x="240.0" y="558.0" text-anchor="middle" class="s">memory (ROM)</text>
+<polygon points="180,150 230,177.0 230,213.0 180,240 180,204.0 195.0,195.0 180,186.0" fill="#16271f" stroke="#9fe3b4" stroke-width="3"/>
+<text x="211.0" y="201.0" class="s" text-anchor="middle">ADD</text>
+<rect x="430" y="140" width="200" height="190" rx="6" fill="#16271f" stroke="#9fe3b4" stroke-width="3"/>
+<text x="530.0" y="241.0" text-anchor="middle" class="t"></text>
+<text x="530" y="172" class="t" text-anchor="middle">Main Control</text>
+<text x="530" y="207" class="cs" text-anchor="middle">RegDst · Jump · Branch</text>
+<text x="530" y="237" class="cs" text-anchor="middle">MemRead · MemToReg</text>
+<text x="530" y="267" class="cs" text-anchor="middle">ALUOp · MemWrite</text>
+<text x="530" y="297" class="cs" text-anchor="middle">ALUSrc · RegWrite</text>
+<rect x="450" y="420" width="190" height="260" rx="6" fill="#16271f" stroke="#9fe3b4" stroke-width="3"/>
+<text x="545.0" y="556.0" text-anchor="middle" class="t"></text>
+<text x="545" y="402" class="t" text-anchor="middle">Registers 32 × 32</text>
+<text x="458" y="470" class="p" text-anchor="start">Read reg 1</text>
+<text x="458" y="525" class="p" text-anchor="start">Read reg 2</text>
+<text x="458" y="612" class="p" text-anchor="start">Write reg</text>
+<text x="458" y="655" class="p" text-anchor="start">Write data</text>
+<text x="632" y="492" class="p" text-anchor="end">Read data 1</text>
+<text x="632" y="595" class="p" text-anchor="end">Read data 2</text>
+<text x="545" y="700" class="c" text-anchor="middle">RegWrite</text>
+<rect x="412" y="570" width="24" height="75" rx="12" fill="#16271f" stroke="#9fe3b4" stroke-width="3"/>
+<text x="424" y="592" class="m" text-anchor="middle">0</text>
+<text x="424" y="633" class="m" text-anchor="middle">1</text>
+<text x="424" y="560" class="c" text-anchor="middle">RegDst</text>
+<ellipse cx="515" cy="755" rx="45" ry="28" fill="#16271f" stroke="#9fe3b4" stroke-width="3"/>
+<text x="515" y="761" class="s" text-anchor="middle">Sign ext</text>
+<ellipse cx="735" cy="60" rx="35" ry="22" fill="#16271f" stroke="#9fe3b4" stroke-width="3"/>
+<text x="735" y="66" class="s" text-anchor="middle">« 2</text>
+<ellipse cx="720" cy="220" rx="30" ry="20" fill="#16271f" stroke="#9fe3b4" stroke-width="3"/>
+<text x="720" y="226" class="s" text-anchor="middle">« 2</text>
+<polygon points="820,150 870,177.0 870,213.0 820,240 820,204.0 835.0,195.0 820,186.0" fill="#16271f" stroke="#9fe3b4" stroke-width="3"/>
+<text x="851.0" y="201.0" class="s" text-anchor="middle">ADD</text>
+<rect x="930" y="145" width="24" height="90" rx="12" fill="#16271f" stroke="#9fe3b4" stroke-width="3"/>
+<text x="942" y="167" class="m" text-anchor="middle">0</text>
+<text x="942" y="223" class="m" text-anchor="middle">1</text>
+<text x="942" y="135" class="c" text-anchor="middle">Branch &amp; Zero</text>
+<rect x="1040" y="40" width="24" height="170" rx="12" fill="#16271f" stroke="#9fe3b4" stroke-width="3"/>
+<text x="1052" y="62" class="m" text-anchor="middle">1</text>
+<text x="1052" y="198" class="m" text-anchor="middle">0</text>
+<text x="1052" y="30" class="c" text-anchor="middle">Jump</text>
+<rect x="680" y="565" width="24" height="100" rx="12" fill="#16271f" stroke="#9fe3b4" stroke-width="3"/>
+<text x="692" y="587" class="m" text-anchor="middle">0</text>
+<text x="692" y="653" class="m" text-anchor="middle">1</text>
+<text x="692" y="555" class="c" text-anchor="middle">ALUSrc</text>
+<polygon points="740,420 820,470 820,610 740,664 740,570 762,542 740,514" fill="#16271f" stroke="#9fe3b4" stroke-width="3"/>
+<text x="795" y="548" class="t" text-anchor="middle">ALU</text>
+<ellipse cx="780" cy="740" rx="62" ry="28" fill="#16271f" stroke="#9fe3b4" stroke-width="3"/>
+<text x="780" y="746" class="s" text-anchor="middle">ALU Control</text>
+<text x="850" y="770" class="c" text-anchor="start">ALUOp</text>
+<rect x="890" y="430" width="140" height="250" rx="6" fill="#16271f" stroke="#9fe3b4" stroke-width="3"/>
+<text x="960.0" y="561.0" text-anchor="middle" class="t"></text>
+<text x="960" y="421" class="t" text-anchor="middle">Data memory 64 × 32</text>
+<text x="898" y="545" class="p" text-anchor="start">Address</text>
+<text x="898" y="645" class="p" text-anchor="start">Write data</text>
+<text x="1022" y="615" class="p" text-anchor="end">Read data</text>
+<text x="960" y="700" class="c" text-anchor="middle">MemRead · MemWrite</text>
+<rect x="1080" y="535" width="24" height="100" rx="12" fill="#16271f" stroke="#9fe3b4" stroke-width="3"/>
+<text x="1092" y="557" class="m" text-anchor="middle">0</text>
+<text x="1092" y="623" class="m" text-anchor="middle">1</text>
+<text x="1092" y="525" class="c" text-anchor="middle">MemToReg</text>
+<text x="30" y="895" class="f" text-anchor="start">SINGLE-CYCLE CPU  ·  32-bit MIPS datapath, drawn from my Logisim-evolution build</text>
+</svg>
