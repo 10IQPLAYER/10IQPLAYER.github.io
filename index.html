@@ -302,17 +302,17 @@ while (1) {
 28: add  $t2, $t0, $t1     # $t2 = $t0 + $t1
 32: sw   $t2, 2($zero)     # mem[2] = sum`,
   circuits:[
-   ['img/cpu/main.png','main: the whole CPU wired together (PC_PATH, instruction ROM, MainControl, register file, ALU, data RAM)'],
-   ['img/cpu/pc-path.png','PC_PATH: program counter, PC + 4 and branch adders, jump address and next-PC muxes'],
-   ['img/cpu/main-control.svg','MainControl: decodes the opcode into every control line (full view, drawn from my .circ file)'],
-   ['img/cpu/alu-control.png','ALUControl: ALUOp + funct pick the ALU operation'],
-   ['img/cpu/register-group.svg','Register_Group: 32 registers, a 5-to-32 write decoder and two 32-way read muxes (full view, drawn from my .circ file)'],
-   ['img/cpu/register.svg','REGISTER_FLIPFLOP: one 32-bit register built from 32 D flip-flops with a load mux (full view, drawn from my .circ file)'],
-   ['img/cpu/alu-32bit.svg','ALU_32bit: 31 one-bit slices, the MSB slice, the negative flag and the 32-input NOR zero flag (full view, drawn from my .circ file)'],
-   ['img/cpu/alu-1bit.png','ALU_1bit: one slice with AInvert, BInvert, AND, OR, adder and Less'],
-   ['img/cpu/alu-1bit-msb.png','ALU_1bit_MSB: the top slice, with Set and overflow detection'],
-   ['img/cpu/overflow.png','Overflow_Detection: catches signed overflow from the sign bits'],
-   ['img/cpu/alu-test.png','ALU_TEST: the test bench I used to check the 32-bit ALU']],
+   ['img/cpu/alu-1bit.png','ALU_1bit: the starting point. One bit of the ALU: AInvert and BInvert muxes, an AND gate, an OR gate, a full adder and a Less input, with Operation choosing the result'],
+   ['img/cpu/overflow.png','Overflow_Detection: a small gate circuit that flags signed overflow from the sign bits of A, B and the sum. The top ALU bit needs it'],
+   ['img/cpu/alu-1bit-msb.png','ALU_1bit_MSB: the same slice as ALU_1bit, plus the Set output for set-less-than and Overflow_Detection built in. This is bit 31'],
+   ['img/cpu/alu-32bit.svg','ALU_32bit: 31 ALU_1bit slices chained by their carries, with ALU_1bit_MSB on top, a negative flag and a 32-input NOR for the zero flag (full view, drawn from my .circ file)'],
+   ['img/cpu/alu-test.png','ALU_TEST: a test bench for ALU_32bit, to check every operation before using it in the CPU'],
+   ['img/cpu/register.svg','REGISTER_FLIPFLOP: the storage building block. One 32-bit register made of 32 D flip-flops, with a Load mux that keeps the old value or takes the new one (full view, drawn from my .circ file)'],
+   ['img/cpu/register-group.svg','Register_Group: 32 copies of REGISTER_FLIPFLOP make the register file. A 5-to-32 decoder picks which one to write, and two 32-way muxes read two at once (full view, drawn from my .circ file)'],
+   ['img/cpu/pc-path.png','PC_PATH: the program counter is one more REGISTER_FLIPFLOP. Around it sit the PC + 4 adder, the sign-extend and shift-left-2 branch adder, the jump address and the next-PC muxes'],
+   ['img/cpu/alu-control.png','ALUControl: turns ALUOp plus the instruction\'s funct field into the 4-bit code that drives ALU_32bit'],
+   ['img/cpu/main-control.svg','MainControl: decodes the 6-bit opcode (R-type, lw, sw, beq, j) into every control line: RegDst, MemRead, MemToReg, MemWrite, Branch, ALUOp, Jump, RegWrite and ALUSrc (full view, drawn from my .circ file)'],
+   ['img/cpu/main.png','main: everything above wired together with the instruction ROM and data RAM into the finished single-cycle CPU']],
   photos:[['img/cpu-datapath.svg','Datapath diagram, redrawn from my Logisim circuit (click to enlarge)']],
   tags:['Logisim-evolution','MIPS','32-bit ALU','Computer architecture','Datapath','Control unit'],comments:[]},
  {id:'adc',title:'ADC & DAC Design',type:'analog',date:'Mixed-signal',status:'Done',color:'#142430',accent:'#5fd0ee',
@@ -915,7 +915,7 @@ function projectHtml(p){
  ${p.parts?`<h2>${esc(p.partsTitle||'Parts')}</h2><ul class="parts">${p.parts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
  ${p.pins?`<h2>Pin map</h2><div class="scroll"><table class="pins"><tr><th>Component</th><th>Pin</th><th>Why this pin</th></tr>${p.pins.map(r=>`<tr>${r.map((c,i)=>i===1?`<td><code>${esc(c)}</code></td>`:`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`:''}
  ${p.code?`<h2>${esc(p.codeTitle||'The tracking loop')}</h2><pre class="code">${esc(p.code)}</pre>`:''}
- ${p.circuits?`<h2>Circuit diagrams</h2><p class="mute">Every circuit in my Logisim project. Click one to open it, then click the picture to zoom in.</p><div class="gal">${p.circuits.map(([src,cap],i)=>`<button class="ph" data-circ="${esc(p.id)}:${i}"><img src="${esc(src)}" alt="${esc(cap)}" loading="lazy" style="object-position:top;background:#fff"><span>${esc(cap.split(':')[0])}</span></button>`).join('')}</div>`:''}
+ ${p.circuits?`<h2>Circuit diagrams</h2><p class="mute">In build order: each circuit is made from the ones before it, from a single ALU bit up to the whole CPU. Click one to open it, then click the picture to zoom in.</p><div class="gal">${p.circuits.map(([src,cap],i)=>`<button class="ph" data-circ="${esc(p.id)}:${i}"><img src="${esc(src)}" alt="${esc(cap)}" loading="lazy" style="object-position:top;background:#fff"><span>${i+1}. ${esc(cap.split(':')[0])}</span></button>`).join('')}</div>`:''}
  ${p.photos?`<h2>Photos</h2><div class="gal">${p.photos.map(([src,cap],i)=>`<button class="ph" data-photo="${esc(p.id)}:${i}"><img src="${esc(src)}" alt="${esc(cap)}" loading="lazy"><span>${esc(cap)}</span></button>`).join('')}</div>`:''}
  <h2>Comments (${p.comments.length})</h2>
  <form class="stack" data-comment="${esc(p.id)}"><textarea rows="2" maxlength="300" placeholder="Leave a comment" aria-label="Your comment"></textarea><div><button class="chip" style="background:var(--bar);color:#fff">Post comment</button></div></form>
@@ -1051,7 +1051,7 @@ os.addEventListener('click',e=>{
  else if(d.open){openProject(d.open)}
  else if(d.lab){const l=LABS.find(x=>x.id===d.lab);if(l)openWin('lab-'+l.id,l.title,'doc',`<div class="paper cv"><h1>${esc(l.title)}</h1><p class="mute">${esc(l.course)} · ${esc(l.date)}</p><p><b>${esc(l.summary)}</b></p>${(l.sections||[]).map(([h,t])=>`<h2>${esc(h)}</h2><p>${esc(t)}</p>`).join('')}</div>`,680,560)}
  else if(d.gphoto){const g=GAMES[+d.gphoto];if(g&&g.photo)openWin('gp-'+d.gphoto,g.name+' screenshot','doc',`<figure class="big"><img src="${esc(g.photo)}" alt="${esc(g.name)} rank screenshot"><figcaption>${esc(g.name)}: ${esc(g.rank)}</figcaption></figure>`,900,600)}
- else if(d.circ){const [pid,i]=d.circ.split(':'),pr=PROJECTS.find(x=>x.id===pid),ph=pr&&pr.circuits[+i];if(ph)openWin('ci-'+d.circ.replace(':','-'),ph[1].split(':')[0],'doc',`<figure class="zoomfig"><figcaption>${esc(ph[1])}</figcaption><img src="${esc(ph[0])}" alt="${esc(ph[1])}" title="Click to zoom"></figure>`,1000,700)}
+ else if(d.circ){const [pid,i]=d.circ.split(':'),pr=PROJECTS.find(x=>x.id===pid),ph=pr&&pr.circuits[+i];if(ph)openWin('ci-'+d.circ.replace(':','-'),(+i+1)+'. '+ph[1].split(':')[0],'doc',`<figure class="zoomfig"><figcaption>${esc(ph[1])}</figcaption><img src="${esc(ph[0])}" alt="${esc(ph[1])}" title="Click to zoom"></figure>`,1000,700)}
  else if(d.photo){const [pid,i]=d.photo.split(':'),pr=PROJECTS.find(x=>x.id===pid),ph=pr&&pr.photos[+i];if(ph)openWin('ph-'+d.photo.replace(':','-'),ph[1],'doc',`<figure class="big"><img src="${esc(ph[0])}" alt="${esc(ph[1])}"><figcaption>${esc(ph[1])}</figcaption></figure>`,720,560)}
  else if(d.filter){filt=d.filter;tick();refresh('projects')}
  else if(d.task){const w=WIN[d.task];if(w.el.classList.contains('on')&&!w.el.classList.contains('min'))w.el.classList.add('min');else{w.el.classList.remove('min');focusWin(d.task)}drawTasks()}
